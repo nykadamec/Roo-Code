@@ -1,0 +1,27 @@
+{
+	"greeting": "Vítejte v Roo Code!",
+	"introduction": "S řadou vestavěných a rozšiřitelných režimů vám Roo Code umožňuje plánovat, architekturovat, kódovat, ladit a zvyšovat vaši produktivitu jako nikdy předtím.",
+	"notice": "Pro začátek toto rozšíření potřebuje poskytovatele API.",
+	"start": "Pojďme na to!",
+	"routers": {
+		"requesty": {
+			"description": "Váš optimalizovaný LLM router",
+			"incentive": "1 $ zdarma na kredit"
+		},
+		"openrouter": {
+			"description": "Jednotné rozhraní pro LLM"
+		}
+	},
+	"chooseProvider": "Pro svou magii potřebuje Roo API klíč.",
+	"startRouter": "Doporučujeme použít LLM router:",
+	"startCustom": "Nebo můžete přinést svůj API klíč poskytovatele:",
+	"telemetry": {
+		"title": "Pomozte zlepšit Roo Code",
+		"anonymousTelemetry": "Odesílejte anonymní chyby a údaje o používání, abychom mohli opravovat chyby a zlepšovat rozšíření. Žádný kód, prompty ani osobní údaje nejsou nikdy odesílány (pokud se nepřipojíte k Roo Code Cloud). Podrobnosti naleznete v našich <privacyLink>zásadách ochrany osobních údajů</privacyLink>.",
+		"changeSettings": "Toto můžete vždy změnit ve spodní části <settingsLink>nastavení</settingsLink>",
+		"settings": "nastavení",
+		"allow": "Povolit",
+		"deny": "Zakázat"
+	},
+	"importSettings": "Importovat nastavení"
+}

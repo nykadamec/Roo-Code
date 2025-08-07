@@ -1,0 +1,22 @@
+{
+	"errors": {
+		"invalid_settings_format": "Neplatný formát JSON nastavení MCP. Ujistěte se prosím, že vaše nastavení následují správný formát JSON.",
+		"invalid_settings_syntax": "Neplatný formát JSON nastavení MCP. Zkontrolujte prosím svůj soubor nastavení na syntaktické chyby.",
+		"invalid_settings_validation": "Neplatný formát nastavení MCP: {{errorMessages}}",
+		"create_json": "Vytvoření nebo otevření .roo/mcp.json selhalo: {{error}}",
+		"failed_update_project": "Aktualizace projektových MCP serverů selhala",
+		"invalidJsonArgument": "Roo se pokusil použít {{toolName}} s neplatným argumentem JSON. Opakuji..."
+	},
+	"info": {
+		"server_restarting": "Restartuji {{serverName}} MCP server...",
+		"server_connected": "{{serverName}} MCP server připojen",
+		"server_deleted": "Smazán MCP server: {{serverName}}",
+		"server_not_found": "Server \"{{serverName}}\" nebyl v konfiguraci nalezen",
+		"global_servers_active": "Aktivní globální MCP servery: {{mcpServers}}",
+		"project_servers_active": "Aktivní projektové MCP servery: {{mcpServers}}",
+		"already_refreshing": "MCP servery se již obnovují.",
+		"refreshing_all": "Obnovuji všechny MCP servery...",
+		"all_refreshed": "Všechny MCP servery byly obnoveny.",
+		"project_config_deleted": "Konfigurační soubor projektového MCP byl smazán. Všechny projektové MCP servery byly odpojeny."
+	}
+}

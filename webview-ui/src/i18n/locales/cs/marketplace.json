@@ -1,0 +1,150 @@
+{
+	"title": "Roo Marketplace",
+	"tabs": {
+		"installed": "Nainstalováno",
+		"settings": "Nastavení",
+		"browse": "Procházet"
+	},
+	"done": "Hotovo",
+	"refresh": "Obnovit",
+	"filters": {
+		"search": {
+			"placeholder": "Hledat položky marketplace...",
+			"placeholderMcp": "Hledat MCP...",
+			"placeholderMode": "Hledat režimy..."
+		},
+		"type": {
+			"label": "Filtrovat podle typu:",
+			"all": "Všechny typy",
+			"mode": "Režim",
+			"mcpServer": "MCP Server"
+		},
+		"sort": {
+			"label": "Seřadit podle:",
+			"name": "Název",
+			"author": "Autor",
+			"lastUpdated": "Naposledy aktualizováno"
+		},
+		"tags": {
+			"label": "Filtrovat podle štítků:",
+			"clear": "Vymazat štítky",
+			"placeholder": "Pište pro hledání a výběr štítků...",
+			"noResults": "Nebyly nalezeny žádné odpovídající štítky",
+			"selected": "Zobrazuji položky s některým z vybraných štítků",
+			"clickToFilter": "Klikněte na štítky pro filtrování položek"
+		},
+		"none": "Žádné"
+	},
+	"sections": {
+		"organizationMcps": "{{organization}} MCP",
+		"marketplace": "Marketplace"
+	},
+	"type-group": {
+		"modes": "Režimy",
+		"mcps": "MCP Servery"
+	},
+	"items": {
+		"empty": {
+			"noItems": "Nebyly nalezeny žádné položky marketplace",
+			"withFilters": "Zkuste upravit filtry",
+			"noSources": "Zkuste přidat zdroj na kartě Zdroje",
+			"adjustFilters": "Zkuste upravit filtry nebo vyhledávací výrazy",
+			"clearAllFilters": "Vymazat všechny filtry"
+		},
+		"count": "Nalezeno {{count}} položek",
+		"components": "{{count}} komponent",
+		"matched": "{{count}} shod",
+		"refresh": {
+			"button": "Obnovit",
+			"refreshing": "Obnovuji...",
+			"mayTakeMoment": "Toto může chvíli trvat."
+		},
+		"card": {
+			"by": "od {{author}}",
+			"from": "z {{source}}",
+			"install": "Instalovat",
+			"installProject": "Instalovat",
+			"installGlobal": "Instalovat (Globální)",
+			"remove": "Odstranit",
+			"removeProject": "Odstranit",
+			"removeGlobal": "Odstranit (Globální)",
+			"viewSource": "Zobrazit",
+			"viewOnSource": "Zobrazit na {{source}}",
+			"noWorkspaceTooltip": "Otevřete pracovní prostor pro instalaci položek marketplace",
+			"installed": "Nainstalováno",
+			"removeProjectTooltip": "Odstranit z aktuálního projektu",
+			"removeGlobalTooltip": "Odstranit z globální konfigurace",
+			"actionsMenuLabel": "Další akce"
+		},
+		"removeFailed": "Odstranění položky selhalo: {{error}}",
+		"unknownError": "Došlo k neznámé chybě"
+	},
+	"install": {
+		"title": "Instalovat {{name}}",
+		"titleMode": "Instalovat režim {{name}}",
+		"titleMcp": "Instalovat MCP {{name}}",
+		"scope": "Rozsah instalace",
+		"project": "Projekt (aktuální pracovní prostor)",
+		"global": "Globální (všechny pracovní prostory)",
+		"method": "Metoda instalace",
+		"prerequisites": "Předpoklady",
+		"configuration": "Konfigurace",
+		"configurationDescription": "Nakonfigurujte parametry vyžadované pro tento MCP server",
+		"button": "Instalovat",
+		"successTitle": "{{name}} nainstalováno",
+		"successDescription": "Instalace úspěšně dokončena",
+		"installed": "Úspěšně nainstalováno!",
+		"whatNextMcp": "Nyní můžete nakonfigurovat a používat tento MCP server. Klikněte na ikonu MCP v postranním panelu pro přepnutí karet.",
+		"whatNextMode": "Nyní můžete používat tento režim. Klikněte na ikonu Režimy v postranním panelu pro přepnutí karet.",
+		"done": "Hotovo",
+		"goToMcp": "Jít na kartu MCP",
+		"goToModes": "Jít na nastavení režimů",
+		"moreInfoMcp": "Zobrazit dokumentaci MCP {{name}}",
+		"validationRequired": "Zadejte prosím hodnotu pro {{paramName}}"
+	},
+	"sources": {
+		"title": "Konfigurovat zdroje marketplace",
+		"description": "Přidejte Git repozitáře obsahující položky marketplace. Tyto repozitáře budou načteny při procházení marketplace.",
+		"add": {
+			"title": "Přidat nový zdroj",
+			"urlPlaceholder": "URL Git repozitáře (např. https://github.com/username/repo)",
+			"urlFormats": "Podporované formáty: HTTPS (https://github.com/username/repo), SSH (git@github.com:username/repo.git) nebo Git protokol (git://github.com/username/repo.git)",
+			"namePlaceholder": "Zobrazovaný název (max 20 znaků)",
+			"button": "Přidat zdroj"
+		},
+		"current": {
+			"title": "Aktuální zdroje",
+			"empty": "Žádné nakonfigurované zdroje. Přidejte zdroj pro začátek.",
+			"refresh": "Obnovit tento zdroj",
+			"remove": "Odstranit zdroj"
+		},
+		"errors": {
+			"emptyUrl": "URL nemůže být prázdná",
+			"invalidUrl": "Neplatný formát URL",
+			"nonVisibleChars": "URL obsahuje neviditelné znaky kromě mezer",
+			"invalidGitUrl": "URL musí být platná URL Git repozitáře (např. https://github.com/username/repo)",
+			"duplicateUrl": "Tato URL je již v seznamu (shoda bez ohledu na velikost písmen a mezery)",
+			"nameTooLong": "Název musí mít 20 znaků nebo méně",
+			"nonVisibleCharsName": "Název obsahuje neviditelné znaky kromě mezer",
+			"duplicateName": "Tento název se již používá (shoda bez ohledu na velikost písmen a mezery)",
+			"emojiName": "Znaky emoji mohou způsobit problémy se zobrazením",
+			"maxSources": "Maximum {{max}} zdrojů povoleno"
+		}
+	},
+	"removeConfirm": {
+		"mode": {
+			"title": "Odstranit režim",
+			"message": "Opravdu chcete odstranit režim \"{{modeName}}\"?",
+			"rulesWarning": "Tím se také odstraní všechny přidružené soubory pravidel pro tento režim."
+		},
+		"mcp": {
+			"title": "Odstranit MCP server",
+			"message": "Opravdu chcete odstranit MCP server \"{{mcpName}}\"?"
+		},
+		"cancel": "Zrušit",
+		"confirm": "Odstranit"
+	},
+	"footer": {
+		"issueText": "Našli jste problém s položkou marketplace nebo máte návrhy na nové? <0>Otevřete GitHub issue</0> a dejte nám vědět!"
+	}
+}

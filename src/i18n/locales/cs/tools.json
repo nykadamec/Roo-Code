@@ -1,0 +1,18 @@
+{
+	"readFile": {
+		"linesRange": " (řádky {{start}}-{{end}})",
+		"definitionsOnly": " (pouze definice)",
+		"maxLines": " (max {{max}} řádků)",
+		"imageTooLarge": "Soubor obrázku je příliš velký ({{size}} MB). Maximální povolená velikost je {{max}} MB.",
+		"imageWithSize": "Soubor obrázku ({{size}} KB)"
+	},
+	"toolRepetitionLimitReached": "Roo se zasekl ve smyčce a opakovaně provádí stejnou akci ({{toolName}}). To může znamenat problém s jeho aktuální strategií. Zvažte přeformulování úkolu, poskytnutí konkrétnějších pokynů nebo navedení ho na jiný přístup.",
+	"codebaseSearch": {
+		"approval": "Hledám '{{query}}' v kódové bázi..."
+	},
+	"newTask": {
+		"errors": {
+			"policy_restriction": "Vytvoření nového úkolu selhalo kvůli omezením zásad."
+		}
+	}
+}

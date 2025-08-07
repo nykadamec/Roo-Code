@@ -1,0 +1,813 @@
+{
+	"common": {
+		"save": "Uložit",
+		"done": "Hotovo",
+		"cancel": "Zrušit",
+		"reset": "Obnovit",
+		"select": "Vybrat",
+		"add": "Přidat hlavičku",
+		"remove": "Odebrat"
+	},
+	"header": {
+		"title": "Nastavení",
+		"saveButtonTooltip": "Uložit změny",
+		"nothingChangedTooltip": "Žádné změny",
+		"doneButtonTooltip": "Zahodit neuložené změny a zavřít panel nastavení"
+	},
+	"unsavedChangesDialog": {
+		"title": "Neuložené změny",
+		"description": "Chcete zahodit změny a pokračovat?",
+		"cancelButton": "Zrušit",
+		"discardButton": "Zahodit změny"
+	},
+	"sections": {
+		"providers": "Poskytovatelé",
+		"autoApprove": "Automatické schvalování",
+		"browser": "Prohlížeč",
+		"checkpoints": "Kontrolní body",
+		"notifications": "Oznámení",
+		"contextManagement": "Kontext",
+		"terminal": "Terminál",
+		"prompts": "Prompty",
+		"experimental": "Experimentální",
+		"language": "Jazyk",
+		"about": "O Roo Code"
+	},
+	"prompts": {
+		"description": "Nakonfigurujte podpůrné prompty, které se používají pro rychlé akce jako vylepšování promptů, vysvětlování kódu a opravování problémů. Tyto prompty pomáhají Roo poskytovat lepší pomoc pro běžné vývojové úkoly."
+	},
+	"codeIndex": {
+		"title": "Indexování kódové báze",
+		"description": "Nakonfigurujte nastavení indexování kódové báze pro povolení sémantického vyhledávání ve vašem projektu. <0>Zjistit více</0>",
+		"statusTitle": "Stav",
+		"enableLabel": "Povolit indexování kódové báze",
+		"enableDescription": "Povolit indexování kódu pro lepší vyhledávání a porozumění kontextu",
+		"settingsTitle": "Nastavení indexování",
+		"disabledMessage": "Indexování kódové báze je aktuálně zakázáno. Povolte jej v globálním nastavení pro konfiguraci možností indexování.",
+		"providerLabel": "Poskytovatel embeddingů",
+		"embedderProviderLabel": "Poskytovatel embedderu",
+		"selectProviderPlaceholder": "Vybrat poskytovatele",
+		"openaiProvider": "OpenAI",
+		"ollamaProvider": "Ollama",
+		"geminiProvider": "Gemini",
+		"geminiApiKeyLabel": "API klíč:",
+		"geminiApiKeyPlaceholder": "Zadejte váš Gemini API klíč",
+		"mistralProvider": "Mistral",
+		"mistralApiKeyLabel": "API klíč:",
+		"mistralApiKeyPlaceholder": "Zadejte váš Mistral API klíč",
+		"openaiCompatibleProvider": "Kompatibilní s OpenAI",
+		"openAiKeyLabel": "OpenAI API klíč",
+		"openAiKeyPlaceholder": "Zadejte váš OpenAI API klíč",
+		"openAiCompatibleBaseUrlLabel": "Base URL",
+		"openAiCompatibleApiKeyLabel": "API klíč",
+		"openAiCompatibleApiKeyPlaceholder": "Zadejte váš API klíč",
+		"openAiCompatibleModelDimensionLabel": "Dimenze embeddingu:",
+		"modelDimensionLabel": "Dimenze modelu",
+		"openAiCompatibleModelDimensionPlaceholder": "např. 1536",
+		"openAiCompatibleModelDimensionDescription": "Dimenze embeddingu (velikost výstupu) pro váš model. Zkontrolujte dokumentaci svého poskytovatele pro tuto hodnotu. Běžné hodnoty: 384, 768, 1536, 3072.",
+		"modelLabel": "Model",
+		"modelPlaceholder": "Zadejte název modelu",
+		"selectModel": "Vybrat model",
+		"selectModelPlaceholder": "Vybrat model",
+		"ollamaUrlLabel": "Ollama URL:",
+		"ollamaBaseUrlLabel": "Ollama Base URL",
+		"qdrantUrlLabel": "Qdrant URL",
+		"qdrantKeyLabel": "Qdrant klíč:",
+		"qdrantApiKeyLabel": "Qdrant API klíč",
+		"qdrantApiKeyPlaceholder": "Zadejte váš Qdrant API klíč (volitelné)",
+		"setupConfigLabel": "Nastavení",
+		"advancedConfigLabel": "Pokročilá konfigurace",
+		"searchMinScoreLabel": "Práh skóre vyhledávání",
+		"searchMinScoreDescription": "Minimální skóre podobnosti (0.0-1.0) požadované pro výsledky vyhledávání. Nižší hodnoty vracejí více výsledků, ale mohou být méně relevantní. Vyšší hodnoty vracejí méně, ale relevantnější výsledky.",
+		"searchMinScoreResetTooltip": "Obnovit na výchozí hodnotu (0.4)",
+		"searchMaxResultsLabel": "Maximální počet výsledků vyhledávání",
+		"searchMaxResultsDescription": "Maximální počet výsledků vyhledávání, které se vrátí při dotazování na index kódové báze. Vyšší hodnoty poskytují více kontextu, ale mohou zahrnovat méně relevantní výsledky.",
+		"resetToDefault": "Obnovit výchozí",
+		"startIndexingButton": "Spustit indexování",
+		"clearIndexDataButton": "Vymazat data indexu",
+		"unsavedSettingsMessage": "Před spuštěním procesu indexování uložte svá nastavení.",
+		"clearDataDialog": {
+			"title": "Jste si jisti?",
+			"description": "Tuto akci nelze vrátit zpět. Trvale smaže data indexu vaší kódové báze.",
+			"cancelButton": "Zrušit",
+			"confirmButton": "Vymazat data"
+		},
+		"ollamaUrlPlaceholder": "http://localhost:11434",
+		"openAiCompatibleBaseUrlPlaceholder": "https://api.example.com",
+		"modelDimensionPlaceholder": "1536",
+		"qdrantUrlPlaceholder": "http://localhost:6333",
+		"saveError": "Uložení nastavení selhalo",
+		"modelDimensions": "({{dimension}} dimenzí)",
+		"saveSuccess": "Nastavení úspěšně uloženo",
+		"saving": "Ukládání...",
+		"saveSettings": "Uložit",
+		"indexingStatuses": {
+			"standby": "Pohotovost",
+			"indexing": "Indexování",
+			"indexed": "Indexováno",
+			"error": "Chyba"
+		},
+		"close": "Zavřít",
+		"validation": {
+			"qdrantUrlRequired": "Qdrant URL je povinné",
+			"invalidQdrantUrl": "Neplatná Qdrant URL",
+			"invalidOllamaUrl": "Neplatná Ollama URL",
+			"invalidBaseUrl": "Neplatná base URL",
+			"openaiApiKeyRequired": "OpenAI API klíč je povinný",
+			"modelSelectionRequired": "Výběr modelu je povinný",
+			"apiKeyRequired": "API klíč je povinný",
+			"modelIdRequired": "ID modelu je povinné",
+			"modelDimensionRequired": "Dimenze modelu je povinná",
+			"geminiApiKeyRequired": "Gemini API klíč je povinný",
+			"mistralApiKeyRequired": "Mistral API klíč je povinný",
+			"ollamaBaseUrlRequired": "Ollama base URL je povinná",
+			"baseUrlRequired": "Base URL je povinná",
+			"modelDimensionMinValue": "Dimenze modelu musí být větší než 0"
+		}
+	},
+	"autoApprove": {
+		"description": "Povolte Roo automaticky provádět operace bez vyžadování schválení. Povolte tato nastavení pouze pokud plně důvěřujete AI a rozumíte souvisejícím bezpečnostním rizikům.",
+		"enabled": "Automatické schvalování povoleno",
+		"readOnly": {
+			"label": "Čtení",
+			"description": "Pokud je povoleno, Roo bude automaticky zobrazovat obsah adresářů a číst soubory bez nutnosti kliknutí na tlačítko Schválit.",
+			"outsideWorkspace": {
+				"label": "Zahrnout soubory mimo pracovní prostor",
+				"description": "Povolit Roo číst soubory mimo aktuální pracovní prostor bez vyžadování schválení."
+			}
+		},
+		"write": {
+			"label": "Zápis",
+			"description": "Automaticky vytvářet a upravovat soubory bez vyžadování schválení",
+			"delayLabel": "Zpoždění po zápisech, aby diagnostika mohla detekovat potenciální problémy",
+			"outsideWorkspace": {
+				"label": "Zahrnout soubory mimo pracovní prostor",
+				"description": "Povolit Roo vytvářet a upravovat soubory mimo aktuální pracovní prostor bez vyžadování schválení."
+			},
+			"protected": {
+				"label": "Zahrnout chráněné soubory",
+				"description": "Povolit Roo vytvářet a upravovat chráněné soubory (jako .rooignore a konfigurační soubory .roo/) bez vyžadování schválení."
+			}
+		},
+		"browser": {
+			"label": "Prohlížeč",
+			"description": "Automaticky provádět akce prohlížeče bez vyžadování schválení. Poznámka: Platí pouze když model podporuje používání počítače"
+		},
+		"retry": {
+			"label": "Opakovat",
+			"description": "Automaticky opakovat neúspěšné požadavky API, když server vrátí chybovou odpověď",
+			"delayLabel": "Zpoždění před opakováním požadavku"
+		},
+		"mcp": {
+			"label": "MCP",
+			"description": "Povolit automatické schvalování jednotlivých MCP nástrojů v zobrazení MCP serverů (vyžaduje toto nastavení a zaškrtávací políčko nástroje 'Vždy povolit')"
+		},
+		"modeSwitch": {
+			"label": "Režim",
+			"description": "Automaticky přepínat mezi různými režimy bez vyžadování schválení"
+		},
+		"subtasks": {
+			"label": "Dílčí úkoly",
+			"description": "Povolit vytváření a dokončování dílčích úkolů bez vyžadování schválení"
+		},
+		"followupQuestions": {
+			"label": "Otázka",
+			"description": "Automaticky vybrat první navrhovanou odpověď pro následné otázky po nakonfigurovaném časovém limitu",
+			"timeoutLabel": "Čas, po který se čeká před automatickým výběrem první odpovědi"
+		},
+		"execute": {
+			"label": "Spustit",
+			"description": "Automaticky spouštět povolené příkazy terminálu bez vyžadování schválení",
+			"allowedCommands": "Povolené příkazy automatického spuštění",
+			"allowedCommandsDescription": "Předpony příkazů, které mohou být automaticky spuštěny, když je povoleno 'Vždy schvalovat spouštěcí operace'. Přidejte * pro povolení všech příkazů (používejte opatrně).",
+			"deniedCommands": "Zakázané příkazy",
+			"deniedCommandsDescription": "Předpony příkazů, které budou automaticky zamítnuty bez žádosti o schválení. V případě konfliktů s povolenými příkazy má přednost nejdelší shoda předpony. Přidejte * pro zakázání všech příkazů.",
+			"commandPlaceholder": "Zadejte předponu příkazu (např. 'git ')",
+			"deniedCommandPlaceholder": "Zadejte předponu příkazu k zakázání (např. 'rm -rf')",
+			"addButton": "Přidat",
+			"autoDenied": "Příkazy s předponou `{{prefix}}` byly uživatelem zakázány. Neobcházejte toto omezení spuštěním jiného příkazu."
+		},
+		"updateTodoList": {
+			"label": "Úkoly",
+			"description": "Automaticky aktualizovat seznam úkolů bez vyžadování schválení"
+		},
+		"apiRequestLimit": {
+			"title": "Maximální počet",
+			"unlimited": "Neomezeně"
+		},
+		"apiCostLimit": {
+			"title": "Maximální náklady",
+			"unlimited": "Neomezeně"
+		},
+		"maxLimits": {
+			"description": "Automaticky provádět požadavky až do těchto limitů před žádostí o schválení k pokračování."
+		},
+		"toggleAriaLabel": "Přepnout automatické schvalování",
+		"disabledAriaLabel": "Automatické schvalování zakázáno - nejprve vyberte možnosti",
+		"selectOptionsFirst": "Pro povolení automatického schvalování vyberte alespoň jednu možnost níže"
+	},
+	"providers": {
+		"providerDocumentation": "Dokumentace poskytovatele {{provider}}",
+		"configProfile": "Konfigurační profil",
+		"description": "Uložte různé konfigurace API pro rychlé přepínání mezi poskytovateli a nastaveními.",
+		"apiProvider": "Poskytovatel API",
+		"model": "Model",
+		"nameEmpty": "Název nemůže být prázdný",
+		"nameExists": "Profil s tímto názvem již existuje",
+		"deleteProfile": "Smazat profil",
+		"invalidArnFormat": "Neplatný formát ARN. Zkontrolujte prosím výše uvedené příklady.",
+		"enterNewName": "Zadejte nový název",
+		"addProfile": "Přidat profil",
+		"renameProfile": "Přejmenovat profil",
+		"newProfile": "Nový konfigurační profil",
+		"enterProfileName": "Zadejte název profilu",
+		"createProfile": "Vytvořit profil",
+		"cannotDeleteOnlyProfile": "Nelze smazat jediný profil",
+		"searchPlaceholder": "Hledat profily",
+		"searchProviderPlaceholder": "Hledat poskytovatele",
+		"noProviderMatchFound": "Nebyli nalezeni žádní poskytovatelé",
+		"noMatchFound": "Nebyly nalezeny žádné odpovídající profily",
+		"vscodeLmDescription": " API jazykového modelu VS Code umožňuje spouštět modely poskytované dalšími rozšířeními VS Code (včetně, ale neomezeně na GitHub Copilot). Nejjednodušší způsob, jak začít, je nainstalovat rozšíření Copilot a Copilot Chat z trhu VS Code.",
+		"awsCustomArnUse": "Zadejte platný ARN Amazon Bedrock pro model, který chcete použít. Příklady formátu:",
+		"awsCustomArnDesc": "Ujistěte se, že region v ARN odpovídá vašemu výše vybranému regionu AWS.",
+		"openRouterApiKey": "OpenRouter API klíč",
+		"getOpenRouterApiKey": "Získat OpenRouter API klíč",
+		"apiKeyStorageNotice": "API klíče jsou bezpečně uloženy v úložišti tajemství VSCode",
+		"glamaApiKey": "Glama API klíč",
+		"getGlamaApiKey": "Získat Glama API klíč",
+		"useCustomBaseUrl": "Použít vlastní base URL",
+		"useReasoning": "Povolit uvažování",
+		"useHostHeader": "Použít vlastní hlavičku Host",
+		"useLegacyFormat": "Použít starší formát API OpenAI",
+		"customHeaders": "Vlastní hlavičky",
+		"headerName": "Název hlavičky",
+		"headerValue": "Hodnota hlavičky",
+		"noCustomHeaders": "Nebyly definovány žádné vlastní hlavičky. Klikněte na tlačítko + pro přidání jedné.",
+		"requestyApiKey": "Requesty API klíč",
+		"refreshModels": {
+			"label": "Obnovit modely",
+			"hint": "Pro zobrazení nejnovějších modelů prosím znovu otevřete nastavení.",
+			"loading": "Obnovování seznamu modelů...",
+			"success": "Seznam modelů úspěšně obnoven!",
+			"error": "Obnovení seznamu modelů selhalo. Prosím zkuste to znovu."
+		},
+		"getRequestyApiKey": "Získat Requesty API klíč",
+		"openRouterTransformsText": "Komprimovat prompty a řetězce zpráv na velikost kontextu (<a>Transformace OpenRouter</a>)",
+		"anthropicApiKey": "Anthropic API klíč",
+		"getAnthropicApiKey": "Získat Anthropic API klíč",
+		"anthropicUseAuthToken": "Předat Anthropic API klíč jako hlavičku Authorization místo X-Api-Key",
+		"cerebrasApiKey": "Cerebras API klíč",
+		"getCerebrasApiKey": "Získat Cerebras API klíč",
+		"chutesApiKey": "Chutes API klíč",
+		"getChutesApiKey": "Získat Chutes API klíč",
+		"fireworksApiKey": "Fireworks API klíč",
+		"getFireworksApiKey": "Získat Fireworks API klíč",
+		"deepSeekApiKey": "DeepSeek API klíč",
+		"getDeepSeekApiKey": "Získat DeepSeek API klíč",
+		"doubaoApiKey": "Doubao API klíč",
+		"getDoubaoApiKey": "Získat Doubao API klíč",
+		"moonshotApiKey": "Moonshot API klíč",
+		"getMoonshotApiKey": "Získat Moonshot API klíč",
+		"moonshotBaseUrl": "Vstupní bod Moonshot",
+		"zaiApiKey": "Z AI API klíč",
+		"getZaiApiKey": "Získat Z AI API klíč",
+		"zaiEntrypoint": "Vstupní bod Z AI",
+		"zaiEntrypointDescription": "Vyberte prosím příslušný vstupní bod API na základě vaší polohy. Pokud jste v Číně, vyberte open.bigmodel.cn. V opačném případě vyberte api.z.ai.",
+		"geminiApiKey": "Gemini API klíč",
+		"getGroqApiKey": "Získat Groq API klíč",
+		"groqApiKey": "Groq API klíč",
+		"getSambaNovaApiKey": "Získat SambaNova API klíč",
+		"sambaNovaApiKey": "SambaNova API klíč",
+		"getHuggingFaceApiKey": "Získat Hugging Face API klíč",
+		"huggingFaceApiKey": "Hugging Face API klíč",
+		"huggingFaceModelId": "ID modelu",
+		"huggingFaceLoading": "Načítání...",
+		"huggingFaceModelsCount": "({{count}} modelů)",
+		"huggingFaceSelectModel": "Vybrat model...",
+		"huggingFaceSearchModels": "Hledat modely...",
+		"huggingFaceNoModelsFound": "Nebyly nalezeny žádné modely",
+		"huggingFaceProvider": "Poskytovatel",
+		"huggingFaceProviderAuto": "Auto",
+		"huggingFaceSelectProvider": "Vybrat poskytovatele...",
+		"huggingFaceSearchProviders": "Hledat poskytovatele...",
+		"huggingFaceNoProvidersFound": "Nebyli nalezeni žádní poskytovatelé",
+		"getGeminiApiKey": "Získat Gemini API klíč",
+		"openAiApiKey": "OpenAI API klíč",
+		"apiKey": "API klíč",
+		"openAiBaseUrl": "Base URL",
+		"getOpenAiApiKey": "Získat OpenAI API klíč",
+		"mistralApiKey": "Mistral API klíč",
+		"getMistralApiKey": "Získat Mistral / Codestral API klíč",
+		"codestralBaseUrl": "Codestral Base URL (Volitelné)",
+		"codestralBaseUrlDesc": "Nastavte alternativní URL pro model Codestral.",
+		"xaiApiKey": "xAI API klíč",
+		"getXaiApiKey": "Získat xAI API klíč",
+		"litellmApiKey": "LiteLLM API klíč",
+		"litellmBaseUrl": "LiteLLM Base URL",
+		"awsCredentials": "Přihlašovací údaje AWS",
+		"awsProfile": "Profil AWS",
+		"awsApiKey": "API klíč Amazon Bedrock",
+		"awsProfileName": "Název profilu AWS",
+		"awsAccessKey": "Přístupový klíč AWS",
+		"awsSecretKey": "Tajný klíč AWS",
+		"awsSessionToken": "Session token AWS",
+		"awsRegion": "Region AWS",
+		"awsCrossRegion": "Použít跨-region inference",
+		"awsBedrockVpc": {
+			"useCustomVpcEndpoint": "Použít vlastní VPC endpoint",
+			"vpcEndpointUrlPlaceholder": "Zadejte URL VPC endpointu (volitelné)",
+			"examples": "Příklady:"
+		},
+		"enablePromptCaching": "Povolit cachování promptů",
+		"enablePromptCachingTitle": "Povolte cachování promptů pro zlepšení výkonu a snížení nákladů u podporovaných modelů.",
+		"cacheUsageNote": "Poznámka: Pokud nevidíte využití cache, zkuste vybrat jiný model a poté znovu vybrat požadovaný model.",
+		"vscodeLmModel": "Jazykový model",
+		"vscodeLmWarning": "Poznámka: Toto je velmi experimentální integrace a podpora poskytovatelů se bude lišit. Pokud dostanete chybu, že model není podporován, je to problém na straně poskytovatele.",
+		"geminiParameters": {
+			"urlContext": {
+				"title": "Povolit kontext URL",
+				"description": "Umožní Gemini číst propojené stránky pro extrakci, porovnání a syntézu jejich obsahu do informovaných odpovědí."
+			},
+			"groundingSearch": {
+				"title": "Povolit Grounding s vyhledáváním Google",
+				"description": "Připojí Gemini k datům webu v reálném čase pro přesné, aktuální odpovědi s ověřitelnými citacemi."
+			}
+		},
+		"googleCloudSetup": {
+			"title": "Pro použití Google Cloud Vertex AI musíte:",
+			"step1": "1. Vytvořit účet Google Cloud, povolit Vertex AI API a povolit požadované modely Claude.",
+			"step2": "2. Nainstalovat Google Cloud CLI a nakonfigurovat výchozí přihlašovací údaje aplikace.",
+			"step3": "3. Nebo vytvořit servisní účet s přihlašovacími údaji."
+		},
+		"googleCloudCredentials": "Přihlašovací údaje Google Cloud",
+		"googleCloudKeyFile": "Cesta k souboru klíče Google Cloud",
+		"googleCloudProjectId": "ID projektu Google Cloud",
+		"googleCloudRegion": "Region Google Cloud",
+		"lmStudio": {
+			"baseUrl": "Base URL (volitelné)",
+			"modelId": "ID modelu",
+			"speculativeDecoding": "Povolit spekulativní dekódování",
+			"draftModelId": "ID draft modelu",
+			"draftModelDesc": "Draft model musí být ze stejné rodiny modelů, aby spekulativní dekódování fungovalo správně.",
+			"selectDraftModel": "Vybrat draft model",
+			"noModelsFound": "Nebyly nalezeny žádné draft modely. Ujistěte se, že LM Studio běží s povoleným režimem serveru.",
+			"description": "LM Studio umožňuje spouštět modely lokálně na vašem počítači. Pokyny, jak začít, naleznete v jejich <a>quickstart guide</a>. Budete také muset spustit funkci <b>lokálního serveru</b> LM Studio pro použití s tímto rozšířením. <span>Poznámka:</span> Roo Code používá složité prompty a nejlépe funguje s modely Claude. Méně schopné modely nemusí fungovat podle očekávání."
+		},
+		"ollama": {
+			"baseUrl": "Base URL (volitelné)",
+			"modelId": "ID modelu",
+			"description": "Ollama umožňuje spouštět modely lokálně na vašem počítači. Pokyny, jak začít, naleznete v jejich quickstart guide.",
+			"warning": "Poznámka: Roo Code používá složité prompty a nejlépe funguje s modely Claude. Méně schopné modely nemusí fungovat podle očekávání."
+		},
+		"unboundApiKey": "Unbound API klíč",
+		"getUnboundApiKey": "Získat Unbound API klíč",
+		"unboundRefreshModelsSuccess": "Seznam modelů aktualizován! Nyní můžete vybírat z nejnovějších modelů.",
+		"unboundInvalidApiKey": "Neplatný API klíč. Zkontrolujte prosím svůj API klíč a zkuste to znovu.",
+		"humanRelay": {
+			"description": "API klíč není vyžadován, ale uživatel musí pomoci s kopírováním a vkládáním informací do webového chatu AI.",
+			"instructions": "Během používání se objeví dialogové okno a aktuální zpráva bude automaticky zkopírována do schránky. Budete muset tyto informace vložit do webových verzí AI (jako ChatGPT nebo Claude), poté zkopírovat odpověď AI zpět do dialogového okna a kliknout na tlačítko potvrdit."
+		},
+		"openRouter": {
+			"providerRouting": {
+				"title": "Směrování poskytovatele OpenRouter",
+				"description": "OpenRouter směruje požadavky na nejlepší dostupné poskytovatele pro váš model. Ve výchozím nastavení jsou požadavky vyrovnávány zátěží napříč nejlepšími poskytovateli pro maximalizaci dostupnosti. Můžete si však vybrat konkrétního poskytovatele, kterého chcete pro tento model použít.",
+				"learnMore": "Zjistit více o směrování poskytovatelů"
+			}
+		},
+		"customModel": {
+			"capabilities": "Nakonfigurujte schopnosti a ceny pro váš vlastní model kompatibilní s OpenAI. Buďte opatrní při specifikaci schopností modelu, protože mohou ovlivnit výkon Roo Code.",
+			"maxTokens": {
+				"label": "Maximální počet výstupních tokenů",
+				"description": "Maximální počet tokenů, které model může vygenerovat v odpovědi. (Zadejte -1, aby server mohl nastavit maximální počet tokenů.)"
+			},
+			"contextWindow": {
+				"label": "Velikost kontextového okna",
+				"description": "Celkový počet tokenů (vstup + výstup), které model může zpracovat."
+			},
+			"imageSupport": {
+				"label": "Podpora obrázků",
+				"description": "Je tento model schopen zpracovávat a rozumět obrázkům?"
+			},
+			"computerUse": {
+				"label": "Používání počítače",
+				"description": "Je tento model schopen interagovat s prohlížečem? (např. Claude 3.7 Sonnet)."
+			},
+			"promptCache": {
+				"label": "Cachování promptů",
+				"description": "Je tento model schopen cachovat prompty?"
+			},
+			"pricing": {
+				"input": {
+					"label": "Cena vstupu",
+					"description": "Cena za milion tokenů ve vstupu/promptu. To ovlivňuje náklady na odesílání kontextu a pokynů modelu."
+				},
+				"output": {
+					"label": "Cena výstupu",
+					"description": "Cena za milion tokenů v odpovědi modelu. To ovlivňuje náklady na vygenerovaný obsah a dokončení."
+				},
+				"cacheReads": {
+					"label": "Cena čtení z cache",
+					"description": "Cena za milion tokenů pro čtení z cache. Toto je cena účtovaná, když je načtena uložená odpověď."
+				},
+				"cacheWrites": {
+					"label": "Cena zápisu do cache",
+					"description": "Cena za milion tokenů pro zápis do cache. Toto je cena účtovaná, když je prompt poprvé uložen do cache."
+				}
+			},
+			"resetDefaults": "Obnovit výchozí"
+		},
+		"rateLimitSeconds": {
+			"label": "Limit rychlosti",
+			"description": "Minimální čas mezi požadavky API."
+		},
+		"consecutiveMistakeLimit": {
+			"label": "Limit chyb a opakování",
+			"description": "Počet po sobě jdoucích chyb nebo opakovaných akcí před zobrazením dialogu 'Roo má potíže'",
+			"unlimitedDescription": "Povoleno neomezené opakování (automatické pokračování). Dialog se nikdy neobjeví.",
+			"warning": "⚠️ Nastavení na 0 umožňuje neomezené opakování, což může spotřebovat významné využití API"
+		},
+		"reasoningEffort": {
+			"label": "Úsilí o uvažování modelu",
+			"high": "Vysoké",
+			"medium": "Střední",
+			"low": "Nízké"
+		},
+		"setReasoningLevel": "Povolit úsilí o uvažování",
+		"claudeCode": {
+			"pathLabel": "Cesta k Claude Code",
+			"description": "Volitelná cesta k vašemu CLI Claude Code. Ve výchozím nastavení 'claude', pokud není nastaveno.",
+			"placeholder": "Výchozí: claude",
+			"maxTokensLabel": "Maximální počet výstupních tokenů",
+			"maxTokensDescription": "Maximální počet výstupních tokenů pro odpovědi Claude Code. Výchozí je 8000."
+		}
+	},
+	"browser": {
+		"enable": {
+			"label": "Povolit nástroj prohlížeče",
+			"description": "Pokud je povoleno, Roo může používat prohlížeč k interakci s webovými stránkami při používání modelů, které podporují používání počítače. <0>Zjistit více</0>"
+		},
+		"viewport": {
+			"label": "Velikost viewportu",
+			"description": "Vyberte velikost viewportu pro interakce prohlížeče. To ovlivňuje, jak jsou webové stránky zobrazeny a s nimi interagováno.",
+			"options": {
+				"largeDesktop": "Velký desktop (1280x800)",
+				"smallDesktop": "Malý desktop (900x600)",
+				"tablet": "Tablet (768x1024)",
+				"mobile": "Mobil (360x640)"
+			}
+		},
+		"screenshotQuality": {
+			"label": "Kvalita snímku obrazovky",
+			"description": "Upravte kvalitu WebP snímků obrazovky prohlížeče. Vyšší hodnoty poskytují jasnější snímky, ale zvyšují využití tokenů."
+		},
+		"remote": {
+			"label": "Použít vzdálené připojení prohlížeče",
+			"description": "Připojte se k prohlížeči Chrome spuštěnému s povoleným vzdáleným laděním (--remote-debugging-port=9222).",
+			"urlPlaceholder": "Vlastní URL (např. http://localhost:9222)",
+			"testButton": "Otestovat připojení",
+			"testingButton": "Testování...",
+			"instructions": "Zadejte adresu hostitele protokolu DevTools nebo nechte prázdné pro automatické zjištění lokálních instancí Chrome. Tlačítko Test Connection zkusí vlastní URL, pokud je poskytnuta, nebo automaticky zjistí, pokud je pole prázdné."
+		}
+	},
+	"checkpoints": {
+		"enable": {
+			"label": "Povolit automatické kontrolní body",
+			"description": "Pokud je povoleno, Roo bude během provádění úkolu automaticky vytvářet kontrolní body, což usnadní kontrolu změn nebo návrat k dřívějším stavům. <0>Zjistit více</0>"
+		}
+	},
+	"notifications": {
+		"sound": {
+			"label": "Povolit zvukové efekty",
+			"description": "Pokud je povoleno, Roo bude přehrávat zvukové efekty pro oznámení a události.",
+			"volumeLabel": "Hlasitost"
+		},
+		"tts": {
+			"label": "Povolit text na řeč",
+			"description": "Pokud je povoleno, Roo bude nahlas číst své odpovědi pomocí textu na řeč.",
+			"speedLabel": "Rychlost"
+		}
+	},
+	"contextManagement": {
+		"description": "Řiďte, jaké informace jsou zahrnuty v kontextovém okně AI, což ovlivňuje využití tokenů a kvalitu odpovědí",
+		"autoCondenseContextPercent": {
+			"label": "Práh pro spuštění inteligentní kondenzace kontextu",
+			"description": "Když kontextové okno dosáhne tohoto prahu, Roo jej automaticky zkoncentruje."
+		},
+		"condensingApiConfiguration": {
+			"label": "Konfigurace API pro kondenzaci kontextu",
+			"description": "Vyberte, kterou konfiguraci API použít pro operace kondenzace kontextu. Nechte nevybrané pro použití aktuální aktivní konfigurace.",
+			"useCurrentConfig": "Výchozí"
+		},
+		"customCondensingPrompt": {
+			"label": "Vlastní prompt pro kondenzaci kontextu",
+			"description": "Přizpůsobte systémový prompt používaný pro kondenzaci kontextu. Nechte prázdné pro použití výchozího promptu.",
+			"placeholder": "Zadejte sem svůj vlastní kondenzační prompt...\n\nMůžete použít stejnou strukturu jako výchozí prompt:\n- Předchozí konverzace\n- Aktuální práce\n- Klíčové technické koncepty\n- Relevantní soubory a kód\n- Řešení problémů\n- Čekající úkoly a další kroky",
+			"reset": "Obnovit výchozí",
+			"hint": "Prázdné = použít výchozí prompt"
+		},
+		"autoCondenseContext": {
+			"name": "Automaticky spouštět inteligentní kondenzaci kontextu",
+			"description": "Pokud je povoleno, Roo bude automaticky kondenzovat kontext, když je dosaženo prahu. Pokud je zakázáno, můžete stále ručně spustit kondenzaci kontextu."
+		},
+		"openTabs": {
+			"label": "Limit kontextu otevřených karet",
+			"description": "Maximální počet otevřených karet VSCode, které mají být zahrnuty v kontextu. Vyšší hodnoty poskytují více kontextu, ale zvyšují využití tokenů."
+		},
+		"workspaceFiles": {
+			"label": "Limit kontextu souborů pracovního prostoru",
+			"description": "Maximální počet souborů, které mají být zahrnuty v podrobnostech aktuálního pracovního adresáře. Vyšší hodnoty poskytují více kontextu, ale zvyšují využití tokenů."
+		},
+		"rooignore": {
+			"label": "Zobrazit soubory .rooignore v seznamech a vyhledáváních",
+			"description": "Pokud je povoleno, soubory odpovídající vzorům v .rooignore budou zobrazeny v seznamech se symbolem zámku. Pokud je zakázáno, tyto soubory budou zcela skryty před seznamy souborů a vyhledáváními."
+		},
+		"maxConcurrentFileReads": {
+			"label": "Limit souběžného čtení souborů",
+			"description": "Maximální počet souborů, které nástroj 'read_file' může zpracovávat souběžně. Vyšší hodnoty mohou zrychlit čtení více malých souborů, ale zvyšují využití paměti."
+		},
+		"maxReadFile": {
+			"label": "Práh automatického zkrácení čtení souboru",
+			"description": "Roo přečte tento počet řádků, když model vynechá počáteční/koncové hodnoty. Pokud je toto číslo menší než celkový počet souboru, Roo vygeneruje index čísel řádků definic kódu. Zvláštní případy: -1 instruuje Roo, aby četl celý soubor (bez indexování), a 0 instruuje ho, aby nečetl žádné řádky a poskytoval pouze indexy řádků pro minimální kontext. Nižší hodnoty minimalizují počáteční využití kontextu, což umožňuje přesné následné čtení rozsahů řádků. Explicitní požadavky na začátek/konec nejsou tímto nastavením omezeny.",
+			"lines": "řádků",
+			"always_full_read": "Vždy číst celý soubor"
+		},
+		"maxImageFileSize": {
+			"label": "Maximální velikost souboru obrázku",
+			"mb": "MB",
+			"description": "Maximální velikost (v MB) pro soubory obrázků, které mohou být zpracovány nástrojem pro čtení souborů."
+		},
+		"maxTotalImageSize": {
+			"label": "Maximální celková velikost obrázků",
+			"mb": "MB",
+			"description": "Maximální kumulativní limit velikosti (v MB) pro všechny obrázky zpracované v jedné operaci read_file. Při čtení více obrázků je velikost každého obrázku přidána k celku. Pokud by přidání dalšího obrázku překročilo tento limit, bude přeskočen."
+		},
+		"diagnostics": {
+			"includeMessages": {
+				"label": "Automaticky zahrnout diagnostiku do kontextu",
+				"description": "Pokud je povoleno, diagnostické zprávy (chyby) z upravených souborů budou automaticky zahrnuty do kontextu. Vždy můžete ručně zahrnout veškerou diagnostiku pracovního prostoru pomocí @problems."
+			},
+			"maxMessages": {
+				"label": "Maximální počet diagnostických zpráv",
+				"description": "Omezuje počet diagnostických zpráv (chyb, varování) zahrnutých v kontextu. Pokud je nastaveno, bude zobrazeno pouze tolik diagnostiky, s prioritou chyb před varováními. Nastavte na 0 pro neomezenou diagnostiku.",
+				"resetTooltip": "Obnovit na výchozí hodnotu (50)",
+				"unlimitedLabel": "Neomezeně"
+			},
+			"delayAfterWrite": {
+				"label": "Zpoždění po zápisech, aby diagnostika mohla detekovat potenciální problémy",
+				"description": "Čas, po který se čeká po zápisech souborů před pokračováním, což umožňuje diagnostickým nástrojům zpracovat změny a detekovat problémy."
+			}
+		},
+		"condensingThreshold": {
+			"label": "Práh spuštění kondenzace",
+			"selectProfile": "Nakonfigurovat práh pro profil",
+			"defaultProfile": "Globální výchozí (všechny profily)",
+			"defaultDescription": "Když kontext dosáhne tohoto procenta, bude automaticky kondenzován pro všechny profily, pokud nemají vlastní nastavení",
+			"profileDescription": "Vlastní práh pouze pro tento profil (přepisuje globální výchozí)",
+			"inheritDescription": "Tento profil dědí globální výchozí práh ({{threshold}}%)",
+			"usesGlobal": "(používá globální {{threshold}}%)"
+		}
+	},
+	"terminal": {
+		"basic": {
+			"label": "Nastavení terminálu: Základní",
+			"description": "Základní nastavení terminálu"
+		},
+		"advanced": {
+			"label": "Nastavení terminálu: Pokročilé",
+			"description": "Následující možnosti mohou vyžadovat restart terminálu pro použití nastavení."
+		},
+		"outputLineLimit": {
+			"label": "Limit výstupu terminálu",
+			"description": "Maximální počet řádků, které mají být zahrnuty ve výstupu terminálu při provádění příkazů. Při překročení budou řádky odstraněny uprostřed, což šetří tokeny. <0>Zjistit více</0>"
+		},
+		"outputCharacterLimit": {
+			"label": "Limit znaků terminálu",
+			"description": "Maximální počet znaků, které mají být zahrnuty ve výstupu terminálu při provádění příkazů. Tento limit má přednost před limitem řádků, aby se zabránilo problémům s pamětí z extrémně dlouhých řádků. Při překročení bude výstup zkrácen. <0>Zjistit více</0>"
+		},
+		"shellIntegrationTimeout": {
+			"label": "Časový limit integrace shellu terminálu",
+			"description": "Maximální čas, po který se čeká na inicializaci integrace shellu před spuštěním příkazů. Pro uživatele s dlouhými časy spouštění shellu může být nutné tuto hodnotu zvýšit, pokud vidíte chyby 'Integrace shellu není k dispozici' v terminálu. <0>Zjistit více</0>"
+		},
+		"shellIntegrationDisabled": {
+			"label": "Zakázat integraci shellu terminálu",
+			"description": "Povolte to, pokud příkazy terminálu nefungují správně nebo vidíte chyby 'Integrace shellu není k dispozici'. Toto používá jednodušší metodu pro spouštění příkazů, která obchází některé pokročilé funkce terminálu. <0>Zjistit více</0>"
+		},
+		"commandDelay": {
+			"label": "Zpoždění příkazu terminálu",
+			"description": "Zpoždění v milisekundách přidané po provedení příkazu. Výchozí nastavení 0 zpoždění zcela deaktivuje. To může pomoci zajistit, že výstup příkazu je plně zachycen v terminálech s časovými problémy. Ve většině terminálů je implementováno nastavením `PROMPT_COMMAND='sleep N'` a Powershell připojuje `start-sleep` na konec každého příkazu. Původně to byl workaround pro chybu VSCode #237208 a nemusí být potřeba. <0>Zjistit více</0>"
+		},
+		"compressProgressBar": {
+			"label": "Komprimovat výstup ukazatele průběhu",
+			"description": "Pokud je povoleno, zpracovává výstup terminálu s návraty vozíku (\\r) pro simulaci, jak by obsah zobrazoval skutečný terminál. Tím se odstraní přechodné stavy ukazatele průběhu a zachová se pouze konečný stav, což ušetří místo v kontextu pro relevantnější informace. <0>Zjistit více</0>"
+		},
+		"powershellCounter": {
+			"label": "Povolit workaround čítače PowerShell",
+			"description": "Pokud je povoleno, přidá čítač k příkazům PowerShell, aby se zajistilo správné provedení příkazu. To pomáhá s terminály PowerShell, které mohou mít problémy se zachytáváním výstupu příkazů. <0>Zjistit více</0>"
+		},
+		"zshClearEolMark": {
+			"label": "Vymazat značku EOL ZSH",
+			"description": "Pokud je povoleno, vymaže značku konce řádku ZSH nastavením PROMPT_EOL_MARK=''. To zabrání problémům s interpretací výstupu příkazu, když výstup končí speciálními znaky jako '%'. <0>Zjistit více</0>"
+		},
+		"zshOhMy": {
+			"label": "Povolit integraci Oh My Zsh",
+			"description": "Pokud je povoleno, nastaví ITERM_SHELL_INTEGRATION_INSTALLED=Yes pro povolení funkcí integrace shellu Oh My Zsh. Použití tohoto nastavení může vyžadovat restart IDE. <0>Zjistit více</0>"
+		},
+		"zshP10k": {
+			"label": "Povolit integraci Powerlevel10k",
+			"description": "Pokud je povoleno, nastaví POWERLEVEL9K_TERM_SHELL_INTEGRATION=true pro povolení funkcí integrace shellu Powerlevel10k. <0>Zjistit více</0>"
+		},
+		"zdotdir": {
+			"label": "Povolit zpracování ZDOTDIR",
+			"description": "Pokud je povoleno, vytvoří dočasný adresář pro ZDOTDIR pro správné zpracování integrace shellu zsh. Tím se zajistí, že integrace shellu VSCode funguje správně se zsh při zachování vaší konfigurace zsh. <0>Zjistit více</0>"
+		},
+		"inheritEnv": {
+			"label": "Dědit proměnné prostředí",
+			"description": "Pokud je povoleno, terminál zdědí proměnné prostředí z nadřazeného procesu VSCode, jako jsou nastavení integrace shellu definované uživatelským profilem. Tím se přímo přepíná globální nastavení VSCode `terminal.integrated.inheritEnv`. <0>Zjistit více</0>"
+		}
+	},
+	"advancedSettings": {
+		"title": "Pokročilá nastavení"
+	},
+	"advanced": {
+		"diff": {
+			"label": "Povolit úpravy přes diffy",
+			"description": "Pokud je povoleno, Roo bude schop rychleji upravovat soubory a automaticky odmítne zkrácené zápisy celých souborů. Funguje nejlépe s nejnovějším modelem Claude 3.7 Sonnet.",
+			"strategy": {
+				"label": "Strategie diffu",
+				"options": {
+					"standard": "Standardní (jeden blok)",
+					"multiBlock": "Experimentální: Multi-block diff",
+					"unified": "Experimentální: Unified diff"
+				},
+				"descriptions": {
+					"standard": "Standardní strategie diffu aplikuje změny na jeden blok kódu najednou.",
+					"unified": "Strategie unified diffu používá více přístupů k aplikaci diffů a vybere nejlepší přístup.",
+					"multiBlock": "Strategie multi-block diffu umožňuje aktualizovat více bloků kódu v souboru v jednom požadavku."
+				}
+			},
+			"matchPrecision": {
+				"label": "Přesnost shody",
+				"description": "Tento posuvník řídí, jak přesně se musí sekce kódu shodovat při aplikaci diffů. Nižší hodnoty umožňují flexibilnější shodu, ale zvyšují riziko nesprávných nahrazení. Používejte hodnoty pod 100 % s extrémní opatrností."
+			}
+		},
+		"todoList": {
+			"label": "Povolit nástroj seznamu úkolů",
+			"description": "Pokud je povoleno, Roo může vytvářet a spravovat seznamy úkolů pro sledování postupu úkolů. To pomáhá organizovat složité úkoly do zvládnutelných kroků."
+		}
+	},
+	"experimental": {
+		"DIFF_STRATEGY_UNIFIED": {
+			"name": "Použít experimentální strategii unified diffu",
+			"description": "Povolte experimentální strategii unified diffu. Tato strategie může snížit počet opakování způsobených chybami modelu, ale může způsobit neočekávané chování nebo nesprávné úpravy. Povolte pouze pokud rozumíte rizikům a jste ochotni pečlivě zkontrolovat všechny změny."
+		},
+		"SEARCH_AND_REPLACE": {
+			"name": "Použít experimentální nástroj pro vyhledávání a nahrazování",
+			"description": "Povolte experimentální nástroj pro vyhledávání a nahrazování, který umožňuje Roo nahradit více instancí hledaného výrazu v jednom požadavku."
+		},
+		"INSERT_BLOCK": {
+			"name": "Použít experimentální nástroj pro vkládání obsahu",
+			"description": "Povolte experimentální nástroj pro vkládání obsahu, který umožňuje Roo vkládat obsah na konkrétní čísla řádků bez nutnosti vytvářet diff."
+		},
+		"POWER_STEERING": {
+			"name": "Použít experimentální režim \"power steering\"",
+			"description": "Pokud je povoleno, Roo bude model častěji připomínat podrobnosti jeho aktuální definice režimu. To povede k silnější dodržování definic rolí a vlastních pokynů, ale použije více tokenů na zprávu."
+		},
+		"CONCURRENT_FILE_READS": {
+			"name": "Povolit souběžné čtení souborů",
+			"description": "Pokud je povoleno, Roo může číst více souborů v jednom požadavku. Pokud je zakázáno, Roo musí číst soubory jeden po druhém. Zakázání může pomoci při práci s méně schopnými modely nebo když chcete mít větší kontrolu nad přístupem k souborům."
+		},
+		"MULTI_SEARCH_AND_REPLACE": {
+			"name": "Použít experimentální nástroj multi block diffu",
+			"description": "Pokud je povoleno, Roo použije nástroj multi block diffu. Pokusí se aktualizovat více bloků kódu v souboru v jednom požadavku."
+		},
+		"MARKETPLACE": {
+			"name": "Povolit Marketplace",
+			"description": "Pokud je povoleno, můžete instalovat MCP a vlastní režimy z Marketplace."
+		},
+		"MULTI_FILE_APPLY_DIFF": {
+			"name": "Povolit souběžné úpravy souborů",
+			"description": "Pokud je povoleno, Roo může upravovat více souborů v jednom požadavku. Pokud je zakázáno, Roo musí upravovat soubory jeden po druhém. Zakázání může pomoci při práci s méně schopnými modely nebo když chcete mít větší kontrolu nad úpravami souborů."
+		},
+		"PREVENT_FOCUS_DISRUPTION": {
+			"name": "Úpravy na pozadí",
+			"description": "Pokud je povoleno, zabrání se narušení fokusu editoru. Úpravy souborů probíhají na pozadí bez otevírání zobrazení diffů nebo přebírání fokusu. Můžete pokračovat v práci bez přerušení, zatímco Roo provádí změny. Soubory mohou být otevřeny bez fokusu pro zachycení diagnostiky nebo zůstat zcela uzavřeny."
+		},
+		"ASSISTANT_MESSAGE_PARSER": {
+			"name": "Použít nový analyzátor zpráv",
+			"description": "Povolte experimentální proudový analyzátor zpráv, který poskytuje významná vylepšení výkonu pro dlouhé odpovědi asistenta efektivnějším zpracováním zpráv."
+		}
+	},
+	"promptCaching": {
+		"label": "Zakázat cachování promptů",
+		"description": "Pokud je zaškrtnuto, Roo nebude používat cachování promptů pro tento model."
+	},
+	"temperature": {
+		"useCustom": "Použít vlastní teplotu",
+		"description": "Řídí náhodnost v odpovědích modelu.",
+		"rangeDescription": "Vyšší hodnoty činí výstup náhodnějším, nižší hodnoty činí výstup determinističtějším."
+	},
+	"modelInfo": {
+		"supportsImages": "Podporuje obrázky",
+		"noImages": "Nepodporuje obrázky",
+		"supportsComputerUse": "Podporuje používání počítače",
+		"noComputerUse": "Nepodporuje používání počítače",
+		"supportsPromptCache": "Podporuje cachování promptů",
+		"noPromptCache": "Nepodporuje cachování promptů",
+		"maxOutput": "Maximální výstup",
+		"inputPrice": "Cena vstupu",
+		"outputPrice": "Cena výstupu",
+		"cacheReadsPrice": "Cena čtení z cache",
+		"cacheWritesPrice": "Cena zápisu do cache",
+		"enableStreaming": "Povolit proudové zpracování",
+		"enableR1Format": "Povolit parametry modelu R1",
+		"enableR1FormatTips": "Musí být povoleno při používání modelů R1 jako QWQ, aby se předešlo chybám 400",
+		"useAzure": "Použít Azure",
+		"azureApiVersion": "Nastavit verzi Azure API",
+		"gemini": {
+			"freeRequests": "* Zdarma až {{count}} požadavků za minutu. Poté závisí fakturace na velikosti promptu.",
+			"pricingDetails": "Další informace naleznete v podrobnostech o cenách.",
+			"billingEstimate": "* Fakturace je odhad - přesná cena závisí na velikosti promptu."
+		}
+	},
+	"modelPicker": {
+		"automaticFetch": "Rozšíření automaticky načítá nejnovější seznam modelů dostupných na <serviceLink>{{serviceName}}</serviceLink>. Pokud si nejste jisti, jaký model vybrat, Roo Code funguje nejlépe s <defaultModelLink>{{defaultModelId}}</defaultModelLink>. Můžete také zkusit hledat \"free\" pro bezplatné možnosti aktuálně dostupné.",
+		"label": "Model",
+		"searchPlaceholder": "Hledat",
+		"noMatchFound": "Nebyla nalezena žádná shoda",
+		"useCustomModel": "Použít vlastní: {{modelId}}"
+	},
+	"footer": {
+		"feedback": "Pokud máte nějaké otázky nebo zpětnou vazbu, neváhejte otevřít problém na <githubLink>github.com/RooCodeInc/Roo-Code</githubLink> nebo se připojit k <redditLink>reddit.com/r/RooCode</redditLink> nebo <discordLink>discord.gg/roocode</discordLink>",
+		"telemetry": {
+			"label": " povolit anonymní hlášení chyb a používání",
+			"description": "Pomozte zlepšit Roo Code odesíláním anonymních údajů o používání a hlášení chyb. Žádný kód, prompty ani osobní údaje nejsou nikdy odesílány (pokud se nepřipojíte k Roo Code Cloud). Podrobnosti naleznete v našich <privacyLink>zásadách ochrany osobních údajů</privacyLink>.",
+			"changeSettings": "Toto můžete vždy změnit ve spodní části <settingsLink>nastavení</settingsLink>",
+			"settings": "nastavení",
+			"allow": "Povolit",
+			"deny": "Zakázat"
+		},
+		"settings": {
+			"import": "Importovat",
+			"export": "Exportovat",
+			"reset": "Obnovit"
+		}
+	},
+	"thinkingBudget": {
+		"maxTokens": "Maximální počet tokenů",
+		"maxThinkingTokens": "Maximální počet thinking tokenů"
+	},
+	"validation": {
+		"apiKey": "Musíte poskytnout platný API klíč.",
+		"awsRegion": "Musíte si vybrat region pro použití s Amazon Bedrock.",
+		"googleCloud": "Musíte poskytnout platné ID projektu Google Cloud a region.",
+		"modelId": "Musíte poskytnout platné ID modelu.",
+		"modelSelector": "Musíte poskytnout platný selektor modelu.",
+		"openAi": "Musíte poskytnout platnou base URL, API klíč a ID modelu.",
+		"arn": {
+			"invalidFormat": "Neplatný formát ARN. Zkontrolujte prosím požadavky na formát.",
+			"regionMismatch": "Varování: Region ve vašem ARN ({{arnRegion}}) neodpovídá vašemu vybranému regionu ({{region}}). To může způsobit problémy s přístupem. Poskytovatel použije region z ARN."
+		},
+		"modelAvailability": "ID modelu ({{modelId}}), které jste poskytli, není k dispozici. Vyberte prosím jiný model.",
+		"providerNotAllowed": "Poskytovatel '{{provider}}' není vaší organizací povolen",
+		"modelNotAllowed": "Model '{{model}}' není pro poskytovatele '{{provider}}' vaší organizací povolen",
+		"profileInvalid": "Tento profil obsahuje poskytovatele nebo model, který není vaší organizací povolen"
+	},
+	"placeholders": {
+		"apiKey": "Zadejte API klíč...",
+		"profileName": "Zadejte název profilu",
+		"accessKey": "Zadejte přístupový klíč...",
+		"secretKey": "Zadejte tajný klíč...",
+		"sessionToken": "Zadejte session token...",
+		"credentialsJson": "Zadejte JSON přihlašovacích údajů...",
+		"keyFilePath": "Zadejte cestu k souboru klíče...",
+		"projectId": "Zadejte ID projektu...",
+		"customArn": "Zadejte ARN (např. arn:aws:bedrock:us-east-1:123456789012:foundation-model/my-model)",
+		"baseUrl": "Zadejte base URL...",
+		"modelId": {
+			"lmStudio": "např. meta-llama-3.1-8b-instruct",
+			"lmStudioDraft": "např. lmstudio-community/llama-3.2-1b-instruct",
+			"ollama": "např. llama3.1"
+		},
+		"numbers": {
+			"maxTokens": "např. 4096",
+			"contextWindow": "např. 128000",
+			"inputPrice": "např. 0.0001",
+			"outputPrice": "např. 0.0002",
+			"cacheWritePrice": "např. 0.00005"
+		}
+	},
+	"defaults": {
+		"ollamaUrl": "Výchozí: http://localhost:11434",
+		"lmStudioUrl": "Výchozí: http://localhost:1234",
+		"geminiUrl": "Výchozí: https://generativelanguage.googleapis.com"
+	},
+	"labels": {
+		"customArn": "Vlastní ARN",
+		"useCustomArn": "Použít vlastní ARN..."
+	},
+	"includeMaxOutputTokens": "Zahrnout maximální počet výstupních tokenů",
+	"includeMaxOutputTokensDescription": "Odeslat parametr maximálního počtu výstupních tokenů v požadavcích API. Někteří poskytovatelé to nemusí podporovat.",
+	"limitMaxTokensDescription": "Omezit maximální počet tokenů v odpovědi",
+	"maxOutputTokensLabel": "Maximální počet výstupních tokenů",
+	"maxTokensGenerateDescription": "Maximální počet tokenů pro generování odpovědi"
+}

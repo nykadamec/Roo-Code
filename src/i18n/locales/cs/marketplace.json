@@ -1,0 +1,63 @@
+{
+	"type-group": {
+		"modes": "Režimy",
+		"mcps": "MCP Servery",
+		"match": "shoda"
+	},
+	"item-card": {
+		"type-mode": "Režim",
+		"type-mcp": "MCP Server",
+		"type-other": "Jiné",
+		"by-author": "od {{author}}",
+		"authors-profile": "Profil autora",
+		"remove-tag-filter": "Odstranit filtr štítku: {{tag}}",
+		"filter-by-tag": "Filtrovat podle štítku: {{tag}}",
+		"component-details": "Detaily komponenty",
+		"view": "Zobrazit",
+		"source": "Zdroj"
+	},
+	"filters": {
+		"search": {
+			"placeholder": "Hledat v marketplace..."
+		},
+		"type": {
+			"label": "Typ",
+			"all": "Všechny typy",
+			"mode": "Režim",
+			"mcpServer": "MCP Server"
+		},
+		"sort": {
+			"label": "Seřadit podle",
+			"name": "Název",
+			"lastUpdated": "Naposledy aktualizováno"
+		},
+		"tags": {
+			"label": "Štítky",
+			"clear": "Vymazat štítky",
+			"placeholder": "Hledat štítky...",
+			"noResults": "Nebyly nalezeny žádné štítky.",
+			"selected": "Zobrazuji položky s některým z vybraných štítků"
+		},
+		"title": "Marketplace"
+	},
+	"done": "Hotovo",
+	"tabs": {
+		"installed": "Nainstalováno",
+		"browse": "Procházet",
+		"settings": "Nastavení"
+	},
+	"items": {
+		"empty": {
+			"noItems": "Nebyly nalezeny žádné položky marketplace.",
+			"emptyHint": "Zkuste upravit filtry nebo vyhledávací výrazy"
+		}
+	},
+	"installation": {
+		"installing": "Instaluji položku: \"{{itemName}}\"",
+		"installSuccess": "\"{{itemName}}\" úspěšně nainstalováno",
+		"installError": "Instalace \"{{itemName}}\" selhala: {{errorMessage}}",
+		"removing": "Odstraňuji položku: \"{{itemName}}\"",
+		"removeSuccess": "\"{{itemName}}\" úspěšně odstraněno",
+		"removeError": "Odstranění \"{{itemName}}\" selhalo: {{errorMessage}}"
+	}
+}

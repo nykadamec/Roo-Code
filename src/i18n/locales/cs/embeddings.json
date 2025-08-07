@@ -1,0 +1,65 @@
+{
+	"unknownError": "Neznámá chyba",
+	"authenticationFailed": "Vytvoření嵌入 selhalo: Ověření selhalo. Zkontrolujte prosím svůj API klíč.",
+	"failedWithStatus": "Vytvoření嵌入 selhalo po {{attempts}} pokusech: HTTP {{statusCode}} - {{errorMessage}}",
+	"failedWithError": "Vytvoření嵌入 selhalo po {{attempts}} pokusech: {{errorMessage}}",
+	"failedMaxAttempts": "Vytvoření嵌入 selhalo po {{attempts}} pokusech",
+	"textExceedsTokenLimit": "Text na indexu {{index}} překračuje maximální limit tokenů ({{itemTokens}} > {{maxTokens}}). Přeskakuji se.",
+	"rateLimitRetry": "Dosažen limit požadavků, opakování za {{delayMs}}ms (pokus {{attempt}}/{{maxRetries}})",
+	"ollama": {
+		"couldNotReadErrorBody": "Nelze přečíst tělo chyby",
+		"requestFailed": "Požadavek Ollama API selhal se stavem {{status}} {{statusText}}: {{errorBody}}",
+		"invalidResponseStructure": "Neplatná struktura odpovědi z Ollama API: pole \"embeddings\" nebylo nalezeno nebo není pole.",
+		"embeddingFailed": "Ollama嵌入 selhalo: {{message}}",
+		"serviceNotRunning": "Služba Ollama neběží na {{baseUrl}}",
+		"serviceUnavailable": "Služba Ollama není k dispozici (stav: {{status}})",
+		"modelNotFound": "Model Ollama nebyl nalezen: {{modelId}}",
+		"modelNotEmbeddingCapable": "Model Ollama není schopen vytvářet嵌入: {{modelId}}",
+		"hostNotFound": "Hostitel Ollama nebyl nalezen: {{baseUrl}}"
+	},
+	"scanner": {
+		"unknownErrorProcessingFile": "Neznámá chyba při zpracování souboru {{filePath}}",
+		"unknownErrorDeletingPoints": "Neznámá chyba při mazání bodů pro {{filePath}}",
+		"failedToProcessBatchWithError": "Zpracování dávky selhalo po {{maxRetries}} pokusech: {{errorMessage}}"
+	},
+	"vectorStore": {
+		"qdrantConnectionFailed": "Připojení k vektorové databázi Qdrant selhalo. Ujistěte se, že Qdrant běží a je přístupný na {{qdrantUrl}}. Chyba: {{errorMessage}}",
+		"vectorDimensionMismatch": "Aktualizace vektorového indexu pro nový model selhala. zkuste prosím vymazat index a začít znovu. Podrobnosti: {{errorMessage}}"
+	},
+	"validation": {
+		"authenticationFailed": "Ověření selhalo. Zkontrolujte prosím svůj API klíč v nastavení.",
+		"connectionFailed": "Připojení ke službě嵌入 selhalo. Zkontrolujte prosím svá nastavení připojení a ujistěte se, že služba běží.",
+		"modelNotAvailable": "Zadaný model není k dispozici. Zkontrolujte prosím svou konfiguraci modelu.",
+		"configurationError": "Neplatná konfigurace嵌入. Zkontrolujte prosím svá nastavení.",
+		"serviceUnavailable": "Služba嵌入 není k dispozici. Ujistěte se prosím, že běží a je přístupná.",
+		"invalidEndpoint": "Neplatný koncový bod API. Zkontrolujte prosím svou konfiguraci URL.",
+		"invalidEmbedderConfig": "Neplatná konfigurace嵌入. Zkontrolujte prosím svá nastavení.",
+		"invalidApiKey": "Neplatný API klíč. Zkontrolujte prosím konfiguraci svého API klíče.",
+		"invalidBaseUrl": "Neplatná základní URL. Zkontrolujte prosím svou konfiguraci URL.",
+		"invalidModel": "Neplatný model. Zkontrolujte prosím konfiguraci svého modelu.",
+		"invalidResponse": "Neplatná odpověď od služby嵌入. Zkontrolujte prosím svou konfiguraci.",
+		"apiKeyRequired": "Pro tento嵌入 je vyžadován API klíč",
+		"baseUrlRequired": "Pro tento嵌入 je vyžadována základní URL"
+	},
+	"serviceFactory": {
+		"openAiConfigMissing": "Konfigurace OpenAI chybí pro vytvoření嵌入",
+		"ollamaConfigMissing": "Konfigurace Ollama chybí pro vytvoření嵌入",
+		"openAiCompatibleConfigMissing": "Konfigurace kompatibilní s OpenAI chybí pro vytvoření嵌入",
+		"geminiConfigMissing": "Konfigurace Gemini chybí pro vytvoření嵌入",
+		"mistralConfigMissing": "Konfigurace Mistral chybí pro vytvoření嵌入",
+		"invalidEmbedderType": "Nakonfigurován neplatný typ嵌入: {{embedderProvider}}",
+		"vectorDimensionNotDeterminedOpenAiCompatible": "Nepodařilo se určit vektorovou dimenzi pro model '{{modelId}}' s poskytovatelem '{{provider}}'. Ujistěte se prosím, že 'Dimenze嵌入' je správně nastavena v nastavení poskytovatele kompatibilního s OpenAI.",
+		"vectorDimensionNotDetermined": "Nepodařilo se určit vektorovou dimenzi pro model '{{modelId}}' s poskytovatelem '{{provider}}'. Zkontrolujte profily modelů nebo konfiguraci.",
+		"qdrantUrlMissing": "Chybí URL Qdrant pro vytvoření vektorového úložiště",
+		"codeIndexingNotConfigured": "Nelze vytvořit služby: Indexování kódu není správně nakonfigurováno"
+	},
+	"orchestrator": {
+		"indexingFailedNoBlocks": "Indexování selhalo: Žádné bloky kódu nebyly úspěšně indexovány. To obvykle indikuje problém s konfigurací嵌入.",
+		"indexingFailedCritical": "Indexování selhalo: Žádné bloky kódu nebyly úspěšně indexovány navzdory nalezení souborů ke zpracování. To indikuje kritické selhání嵌入.",
+		"fileWatcherStarted": "Sledování souborů spuštěno.",
+		"fileWatcherStopped": "Sledování souborů zastaveno.",
+		"failedDuringInitialScan": "Selhání během počátečního skenování: {{errorMessage}}",
+		"unknownError": "Neznámá chyba",
+		"indexingRequiresWorkspace": "Indexování vyžaduje otevřenou složku pracovního prostoru"
+	}
+}

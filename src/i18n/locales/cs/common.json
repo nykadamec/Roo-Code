@@ -1,0 +1,195 @@
+{
+	"extension": {
+		"name": "Roo Code",
+		"description": "Celý tým AI agentů ve vašem editoru."
+	},
+	"number_format": {
+		"thousand_suffix": "k",
+		"million_suffix": "m",
+		"billion_suffix": "mld"
+	},
+	"welcome": "Vítejte, {{name}}! Máte {{count}} notifikací.",
+	"items": {
+		"zero": "Žádné položky",
+		"one": "Jedna položka",
+		"other": "{{count}} položek"
+	},
+	"confirmation": {
+		"reset_state": "Opravdu chcete resetovat veškerý stav a úložiště tajných klíčů v rozšíření? Tuto akci nelze vrátit zpět.",
+		"delete_config_profile": "Opravdu chcete smazat tento konfigurační profil?",
+		"delete_custom_mode_with_rules": "Opravdu chcete smazat tento {scope} režim?\n\nTím se také smaže související složka s pravidly na:\n{rulesFolderPath}"
+	},
+	"errors": {
+		"invalid_data_uri": "Neplatný formát datového URI",
+		"error_copying_image": "Chyba při kopírování obrázku: {{errorMessage}}",
+		"error_opening_image": "Chyba při otevírání obrázku: {{error}}",
+		"error_saving_image": "Chyba při ukládání obrázku: {{errorMessage}}",
+		"could_not_open_file": "Nelze otevřít soubor: {{errorMessage}}",
+		"could_not_open_file_generic": "Nelze otevřít soubor!",
+		"checkpoint_timeout": "Vypršel časový limit při pokusu o obnovení kontrolního bodu.",
+		"checkpoint_failed": "Obnovení kontrolního bodu selhalo.",
+		"git_not_installed": "Pro funkci kontrolních bodů je vyžadován Git. Nainstalujte Git pro povolení kontrolních bodů.",
+		"no_workspace": "Nejprve otevřete složku projektu",
+		"update_support_prompt": "Aktualizace podpůrného příkazu selhala",
+		"reset_support_prompt": "Resetování podpůrného příkazu selhalo",
+		"enhance_prompt": "Vylepšení příkazu selhalo",
+		"get_system_prompt": "Získání systémového příkazu selhalo",
+		"search_commits": "Hledání commitů selhalo",
+		"save_api_config": "Uložení konfigurace API selhalo",
+		"create_api_config": "Vytvoření konfigurace API selhalo",
+		"rename_api_config": "Přejmenování konfigurace API selhalo",
+		"load_api_config": "Načtení konfigurace API selhalo",
+		"delete_api_config": "Smazání konfigurace API selhalo",
+		"list_api_config": "Získání seznamu konfigurací API selhalo",
+		"update_server_timeout": "Aktualizace časového limitu serveru selhala",
+		"hmr_not_running": "Lokální vývojový server neběží, HMR nebude fungovat. Spusťte 'npm run dev' před spuštěním rozšíření pro povolení HMR.",
+		"retrieve_current_mode": "Chyba: nepodařilo se načíst aktuální režim ze stavu.",
+		"failed_delete_repo": "Smazání přidruženého shadow repozitáře nebo větve selhalo: {{error}}",
+		"failed_remove_directory": "Odstranění adresáře úkolu selhalo: {{error}}",
+		"custom_storage_path_unusable": "Vlastní cesta úložiště \"{{path}}\" je nepoužitelná, bude použita výchozí cesta",
+		"cannot_access_path": "Nelze přistoupit k cestě {{path}}: {{error}}",
+		"settings_import_failed": "Import nastavení selhal: {{error}}.",
+		"mistake_limit_guidance": "To může znamenat selhání v myšlenkovém procesu modelu nebo neschopnost správně použít nástroj, což lze zmírnit nějakým uživatelským vedením (např. \"Zkuste úkol rozdělit na menší kroky\").",
+		"violated_organization_allowlist": "Spuštění úkolu selhalo: aktuální profil není kompatibilní s nastavením vaší organizace",
+		"condense_failed": "Kondenzace kontextu selhala",
+		"condense_not_enough_messages": "Nedostatek zpráv pro kondenzaci kontextu",
+		"condensed_recently": "Kontext byl nedávno kondenzován; tento pokus se přeskočí",
+		"condense_handler_invalid": "Obsluha API pro kondenzaci kontextu je neplatná",
+		"condense_context_grew": "Velikost kontextu se během kondenzace zvětšila; tento pokus se přeskočí",
+		"url_timeout": "Načítání webové stránky trvalo příliš dlouho (vypršel časový limit). Může to být způsobeno pomalým připojením, náročnou webovou stránkou nebo dočasnou nedostupností stránek. Můžete to zkusit znovu později nebo zkontrolovat, zda je adresa URL správná.",
+		"url_not_found": "Adresa webové stránky nebyla nalezena. Zkontrolujte, zda je adresa URL správná, a zkuste to znovu.",
+		"no_internet": "Žádné internetové připojení. Zkontrolujte své síťové připojení a zkuste to znovu.",
+		"url_forbidden": "Přístup k této webové stránce je zakázán. Stránka může blokovat automatizovaný přístup nebo vyžadovat ověření.",
+		"url_page_not_found": "Stránka nebyla nalezena. Zkontrolujte, zda je adresa URL správná.",
+		"url_request_aborted": "Požadavek na načtení adresy URL byl přerušen. K tomu může dojít, pokud stránka blokuje automatizovaný přístup, vyžaduje ověření nebo pokud došlo k problému se sítí. Zkuste to znovu nebo zkontrolujte, zda je adresa URL přístupná v běžném prohlížeči.",
+		"url_fetch_failed": "Načtení obsahu adresy URL selhalo: {{error}}",
+		"url_fetch_error_with_url": "Chyba při načítání obsahu pro {{url}}: {{error}}",
+		"command_timeout": "Provádění příkazu vypršelo po {{seconds}} sekundách",
+		"share_task_failed": "Sdílení úkolu selhalo. Zkuste to prosím znovu.",
+		"share_no_active_task": "Žádný aktivní úkol ke sdílení",
+		"share_auth_required": "Vyžadováno ověření. Pro sdílení úkolů se prosím přihlaste.",
+		"share_not_enabled": "Sdílení úkolů není pro tuto organizaci povoleno.",
+		"share_task_not_found": "Úkol nebyl nalezen nebo byl odepřen přístup.",
+		"mode_import_failed": "Import režimu selhal: {{error}}",
+		"delete_rules_folder_failed": "Smazání složky s pravidly selhalo: {{rulesFolderPath}}. Chyba: {{error}}",
+		"command_not_found": "Příkaz '{{name}}' nebyl nalezen",
+		"open_command_file": "Otevření souboru příkazu selhalo",
+		"delete_command": "Smazání příkazu selhalo",
+		"no_workspace_for_project_command": "Pro projektový příkaz nebyla nalezena žádná složka pracovního prostoru",
+		"command_already_exists": "Příkaz \"{{commandName}}\" již existuje",
+		"create_command_failed": "Vytvoření příkazu selhalo",
+		"command_template_content": "---\ndescription: \"Stručný popis toho, co tento příkaz dělá\"\n---\n\nToto je nový příkaz s lomítkem. Upravte tento soubor pro přizpůsobení chování příkazu.",
+		"claudeCode": {
+			"processExited": "Proces Claude Code byl ukončen s kódem {{exitCode}}.",
+			"errorOutput": "Chybový výstup: {{output}}",
+			"processExitedWithError": "Proces Claude Code byl ukončen s kódem {{exitCode}}. Chybový výstup: {{output}}",
+			"stoppedWithReason": "Claude Code bylo zastaveno z důvodu: {{reason}}",
+			"apiKeyModelPlanMismatch": "API klíče a předplatné plány umožňují různé modely. Ujistěte se, že vybraný model je zahrnut ve vašem plánu.",
+			"notFound": "Spustitelný soubor Claude Code '{{claudePath}}' nebyl nalezen.\n\nNainstalujte prosím Claude Code CLI:\n1. Navštivte {{installationUrl}} pro stažení Claude Code\n2. Postupujte podle instalačních pokynů pro váš operační systém\n3. Ujistěte se, že příkaz 'claude' je dostupný ve vaší PATH\n4. Alternativně nakonfigurujte vlastní cestu v nastavení Roo v části 'Claude Code Path'\n\nPůvodní chyba: {{originalError}}"
+		},
+		"gemini": {
+			"generate_stream": "Chyba streamu generování kontextu Gemini: {{error}}",
+			"generate_complete_prompt": "Chyba dokončení Gemini: {{error}}",
+			"sources": "Zdroje:"
+		},
+		"cerebras": {
+			"authenticationFailed": "Ověření Cerebras API selhalo. Zkontrolujte prosím, zda je váš API klíč platný a nevypršel.",
+			"accessForbidden": "Přístup k Cerebras API je zakázán. Váš API klíč možná nemá přístup k požadovanému modelu nebo funkci.",
+			"rateLimitExceeded": "Byl překročen limit požadavků Cerebras API. Počkejte prosím před dalším požadavkem.",
+			"serverError": "Chyba serveru Cerebras API ({{status}}). Zkuste to prosím později.",
+			"genericError": "Chyba Cerebras API ({{status}}): {{message}}",
+			"noResponseBody": "Chyba Cerebras API: Žádné tělo odpovědi",
+			"completionError": "Chyba dokončení Cerebras: {{error}}"
+		}
+	},
+	"warnings": {
+		"no_terminal_content": "Nevybrán žádný obsah terminálu",
+		"missing_task_files": "Soubory tohoto úkolu chybí. Chcete jej odstranit ze seznamu úkolů?",
+		"auto_import_failed": "Automatický import nastavení RooCode selhal: {{error}}"
+	},
+	"info": {
+		"no_changes": "Nebyly nalezeny žádné změny.",
+		"clipboard_copy": "Systémový příkaz byl úspěšně zkopírován do schránky",
+		"history_cleanup": "Vyčištěno {{count}} úkolů s chybějícími soubory z historie.",
+		"custom_storage_path_set": "Vlastní cesta úložiště nastavena: {{path}}",
+		"default_storage_path": "Návrat k používání výchozí cesty úložiště",
+		"settings_imported": "Nastavení byla úspěšně importována.",
+		"auto_import_success": "Nastavení RooCode byla automaticky importována z {{filename}}",
+		"share_link_copied": "Odkaz pro sdílení zkopírován do schránky",
+		"organization_share_link_copied": "Odkaz pro sdílení organizace zkopírován do schránky!",
+		"public_share_link_copied": "Veřejný odkaz pro sdílení zkopírován do schránky!",
+		"image_copied_to_clipboard": "Datový URI obrázku zkopírován do schránky",
+		"image_saved": "Obrázek uložen do {{path}}",
+		"mode_exported": "Režim '{{mode}}' byl úspěšně exportován",
+		"mode_imported": "Režim byl úspěšně importován"
+	},
+	"answers": {
+		"yes": "Ano",
+		"no": "Ne",
+		"remove": "Odstranit",
+		"keep": "Ponechat"
+	},
+	"buttons": {
+		"save": "Uložit",
+		"edit": "Upravit",
+		"learn_more": "Zjistit více"
+	},
+	"tasks": {
+		"canceled": "Chyba úkolu: Byl zastaven a zrušen uživatelem.",
+		"deleted": "Selhání úkolu: Byl zastaven a smazán uživatelem.",
+		"incomplete": "Úkol #{{taskNumber}} (Neúplný)",
+		"no_messages": "Úkol #{{taskNumber}} (Žádné zprávy)"
+	},
+	"storage": {
+		"prompt_custom_path": "Zadejte vlastní cestu pro ukládání historie konverzací, ponechte prázdné pro použití výchozího umístění",
+		"path_placeholder": "D:\\RooCodeStorage",
+		"enter_absolute_path": "Zadejte prosím absolutní cestu (např. D:\\RooCodeStorage nebo /home/user/storage)",
+		"enter_valid_path": "Zadejte prosím platnou cestu"
+	},
+	"input": {
+		"task_prompt": "Co má Roo udělat?",
+		"task_placeholder": "Zadejte zde svůj úkol"
+	},
+	"customModes": {
+		"errors": {
+			"yamlParseError": "Neplatný YAML v souboru .roomodes na řádku {{line}}. Zkontrolujte prosím:\n• Správné odsazení (používejte mezery, ne tabulátory)\n• Odpovídající uvozovky a závorky\n• Platnou syntaxi YAML",
+			"schemaValidationError": "Neplatný formát vlastních režimů v .roomodes:\n{{issues}}",
+			"invalidFormat": "Neplatný formát vlastních režimů. Ujistěte se, že vaše nastavení následují správný formát YAML.",
+			"updateFailed": "Aktualizace vlastního režimu selhala: {{error}}",
+			"deleteFailed": "Smazání vlastního režimu selhalo: {{error}}",
+			"resetFailed": "Resetování vlastních režimů selhalo: {{error}}",
+			"modeNotFound": "Chyba zápisu: Režim nebyl nalezen",
+			"noWorkspaceForProject": "Pro projektově specifický režim nebyla nalezena žádná složka pracovního prostoru",
+			"rulesCleanupFailed": "Režim byl úspěšně smazán, ale nepodařilo se smazat složku s pravidly na {{rulesFolderPath}}. Možná ji budete muset smazat ručně."
+		},
+		"scope": {
+			"project": "projekt",
+			"global": "globální"
+		}
+	},
+	"marketplace": {
+		"mode": {
+			"rulesCleanupFailed": "Režim byl úspěšně odstraněn, ale nepodařilo se smazat složku s pravidly na {{rulesFolderPath}}. Možná ji budete muset smazat ručně."
+		}
+	},
+	"mdm": {
+		"errors": {
+			"cloud_auth_required": "Vaše organizace vyžaduje ověření Roo Code Cloud. Pro pokračování se prosím přihlaste.",
+			"organization_mismatch": "Musíte být ověřeni pomocí účtu Roo Code Cloud vaší organizace.",
+			"verification_failed": "Nepodařilo se ověřit ověření organizace."
+		}
+	},
+	"prompts": {
+		"deleteMode": {
+			"title": "Smazat vlastní režim",
+			"description": "Opravdu chcete smazat tento {{scope}} režim? Tím se také smaže přidružená složka s pravidly na: {{rulesFolderPath}}",
+			"descriptionNoRules": "Opravdu chcete smazat tento vlastní režim?",
+			"confirm": "Smazat"
+		}
+	},
+	"commands": {
+		"preventCompletionWithOpenTodos": {
+			"description": "Zabránit dokončení úkolu, když jsou v seznamu úkolů nedokončené položky"
+		}
+	}
+}

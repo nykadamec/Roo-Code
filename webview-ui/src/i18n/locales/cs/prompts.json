@@ -1,0 +1,210 @@
+{
+	"title": "Režimy",
+	"done": "Hotovo",
+	"modes": {
+		"title": "Režimy",
+		"createNewMode": "Vytvořit nový režim",
+		"importMode": "Importovat režim",
+		"editModesConfig": "Upravit konfiguraci režimů",
+		"editGlobalModes": "Upravit globální režimy",
+		"editProjectModes": "Upravit projektové režimy (.roomodes)",
+		"createModeHelpText": "Režimy jsou specializované persony, které přizpůsobují chování Roo. <0>Zjistěte více o používání režimů</0> nebo <1>přizpůsobení režimů.</1>",
+		"selectMode": "Hledat režimy",
+		"noMatchFound": "Nebyly nalezeny žádné režimy"
+	},
+	"apiConfiguration": {
+		"title": "Konfigurace API",
+		"select": "Vyberte, kterou konfiguraci API použít pro tento režim"
+	},
+	"tools": {
+		"title": "Dostupné nástroje",
+		"builtInModesText": "Nástroje pro vestavěné režimy nelze upravovat",
+		"editTools": "Upravit nástroje",
+		"doneEditing": "Dokončit úpravy",
+		"allowedFiles": "Povolené soubory:",
+		"toolNames": {
+			"read": "Číst soubory",
+			"edit": "Upravit soubory",
+			"browser": "Použít prohlížeč",
+			"command": "Spustit příkazy",
+			"mcp": "Použít MCP"
+		},
+		"noTools": "Žádné"
+	},
+	"roleDefinition": {
+		"title": "Definice role",
+		"resetToDefault": "Obnovit výchozí",
+		"description": "Definujte odbornost a osobnost Roo pro tento režim. Tento popis utváří, jak se Roo prezentuje a přistupuje k úkolům."
+	},
+	"description": {
+		"title": "Krátký popis (pro lidi)",
+		"resetToDefault": "Obnovit výchozí popis",
+		"description": "Krátký popis zobrazený v rozevíracím seznamu výběru režimu."
+	},
+	"whenToUse": {
+		"title": "Kdy použít (volitelné)",
+		"description": "Pokyny pro Roo, kdy by měl být tento režim použit. To pomáhá Orchestrátorovi vybrat správný režim pro úkol.",
+		"resetToDefault": "Obnovit výchozí popis 'Kdy použít'"
+	},
+	"customInstructions": {
+		"title": "Vlastní pokyny specifické pro režim (volitelné)",
+		"resetToDefault": "Obnovit výchozí",
+		"description": "Přidejte behaviorální pokyny specifické pro režim {{modeName}}.",
+		"loadFromFile": "Vlastní pokyny specifické pro režim {{mode}} lze také načíst ze složky <span>.roo/rules-{{slug}}/</span> ve vašem pracovním prostoru (.roorules-{{slug}} a .clinerules-{{slug}} jsou zastaralé a přestanou brzy fungovat)."
+	},
+	"exportMode": {
+		"title": "Exportovat režim",
+		"description": "Exportujte tento režim s pravidly ze složky .roo/rules-{{slug}}/ kombinovanými do sdílitelného souboru YAML. Původní soubory zůstanou nezměněny.",
+		"exporting": "Exportování..."
+	},
+	"importMode": {
+		"selectLevel": "Vyberte, kam importovat tento režim:",
+		"import": "Importovat",
+		"importing": "Importování...",
+		"global": {
+			"label": "Globální úroveň",
+			"description": "Dostupné ve všech projektech. Pokud exportovaný režim obsahoval soubory pravidel, budou znovu vytvořeny v globální složce .roo/rules-{slug}/."
+		},
+		"project": {
+			"label": "Projektová úroveň",
+			"description": "Dostupné pouze v tomto pracovním prostoru. Pokud exportovaný režim obsahoval soubory pravidel, budou znovu vytvořeny ve složce .roo/rules-{slug}/."
+		}
+	},
+	"advanced": {
+		"title": "Pokročilé: Přepsat systémový prompt"
+	},
+	"globalCustomInstructions": {
+		"title": "Vlastní pokyny pro všechny režimy",
+		"description": "Tyto pokyny platí pro všechny režimy. Poskytují základní sadu chování, která může být rozšířena specifickými pokyny pro režimy níže. <0>Zjistit více</0>",
+		"loadFromFile": "Pokyny lze také načíst ze složky <span>.roo/rules/</span> ve vašem pracovním prostoru (.roorules a .clinerules jsou zastaralé a přestanou brzy fungovat)."
+	},
+	"systemPrompt": {
+		"preview": "Náhled systémového promptu",
+		"copy": "Kopírovat systémový prompt do schránky",
+		"title": "Systémový prompt (režim {{modeName}})"
+	},
+	"supportPrompts": {
+		"title": "Podpůrné prompty",
+		"resetPrompt": "Obnovit prompt {{promptType}} na výchozí",
+		"prompt": "Prompt",
+		"enhance": {
+			"apiConfiguration": "Konfigurace API",
+			"apiConfigDescription": "Můžete vybrat konfiguraci API, kterou chcete vždy používat pro vylepšování promptů, nebo jednoduše použít aktuálně vybranou",
+			"useCurrentConfig": "Použít aktuálně vybranou konfiguraci API",
+			"testPromptPlaceholder": "Zadejte prompt pro otestování vylepšení",
+			"previewButton": "Náhled vylepšení promptu",
+			"testEnhancement": "Otestovat vylepšení",
+			"includeTaskHistory": "Zahrnout historii úkolů jako kontext",
+			"includeTaskHistoryDescription": "Pokud je povoleno, posledních 10 zpráv z aktuální konverzace bude zahrnuto jako kontext při vylepšování promptů, což pomůže generovat relevantnější a kontextově uvědomělejší návrhy."
+		},
+		"condense": {
+			"apiConfiguration": "Konfigurace API pro kondenzaci kontextu",
+			"apiConfigDescription": "Vyberte, kterou konfiguraci API použít pro operace kondenzace kontextu. Nechte nevybrané pro použití aktuální aktivní konfigurace.",
+			"useCurrentConfig": "Použít aktuálně vybranou konfiguraci API"
+		},
+		"types": {
+			"ENHANCE": {
+				"label": "Vylepšit prompt",
+				"description": "Použijte vylepšení promptu k získání přizpůsobených návrhů nebo vylepšení pro vaše vstupy. Tím zajistíte, že Roo pochopí váš záměr a poskytne nejlepší možné odpovědi. Dostupné pomocí ikony ✨ v chatu."
+			},
+			"CONDENSE": {
+				"label": "Kondenzace kontextu",
+				"description": "Nakonfigurujte, jak je kontext konverzace kondenzován pro správu limitů tokenů. Tento prompt se používá pro manuální i automatické operace kondenzace kontextu."
+			},
+			"EXPLAIN": {
+				"label": "Vysvětlit kód",
+				"description": "Získejte podrobné vysvětlení úryvků kódu, funkcí nebo celých souborů. Užitečné pro pochopení složitého kódu nebo učení nových vzorů. Dostupné v akcích kódu (ikona žárovky v editoru) a kontextové nabídce editoru (klik pravým tlačítkem na vybraný kód)."
+			},
+			"FIX": {
+				"label": "Opravit problémy",
+				"description": "Získejte pomoc s identifikací a řešením chyb, problémů nebo problémů s kvalitou kódu. Poskytuje podrobného průvodce opravou problémů. Dostupné v akcích kódu (ikona žárovky v editoru) a kontextové nabídce editoru (klik pravým tlačítkem na vybraný kód)."
+			},
+			"IMPROVE": {
+				"label": "Vylepšit kód",
+				"description": "Získejte návrhy na optimalizaci kódu, lepší postupy a architektonická vylepšení při zachování funkčnosti. Dostupné v akcích kódu (ikona žárovky v editoru) a kontextové nabídce editoru (klik pravým tlačítkem na vybraný kód)."
+			},
+			"ADD_TO_CONTEXT": {
+				"label": "Přidat do kontextu",
+				"description": "Přidejte kontext do vašeho aktuálního úkolu nebo konverzace. Užitečné pro poskytnutí dodatečných informací nebo objasnění. Dostupné v akcích kódu (ikona žárovky v editoru) a kontextové nabídce editoru (klik pravým tlačítkem na vybraný kód)."
+			},
+			"TERMINAL_ADD_TO_CONTEXT": {
+				"label": "Přidat obsah terminálu do kontextu",
+				"description": "Přidejte výstup terminálu do vašeho aktuálního úkolu nebo konverzace. Užitečné pro poskytnutí výstupů příkazů nebo protokolů. Dostupné v kontextové nabídce terminálu (klik pravým tlačítkem na vybraný obsah terminálu)."
+			},
+			"TERMINAL_FIX": {
+				"label": "Opravit příkaz terminálu",
+				"description": "Získejte pomoc s opravou příkazů terminálu, které selhaly nebo potřebují vylepšení. Dostupné v kontextové nabídce terminálu (klik pravým tlačítkem na vybraný obsah terminálu)."
+			},
+			"TERMINAL_EXPLAIN": {
+				"label": "Vysvětlit příkaz terminálu",
+				"description": "Získejte podrobná vysvětlení příkazů terminálu a jejich výstupů. Dostupné v kontextové nabídce terminálu (klik pravým tlačítkem na vybraný obsah terminálu)."
+			},
+			"NEW_TASK": {
+				"label": "Spustit nový úkol",
+				"description": "Spustit nový úkol s uživatelským vstupem. Dostupné v paletě příkazů."
+			}
+		}
+	},
+	"advancedSystemPrompt": {
+		"title": "Pokročilé: Přepsat systémový prompt",
+		"description": "<2>⚠️ Varování:</2> Tato pokročilá funkce obchází bezpečnostní opatření. <1>PŘEČTĚTE SI TO, PŘED NEŽ TO POUŽIJETE!</1>Přepište výchozí systémový prompt vytvořením souboru na <span>.roo/system-prompt-{{slug}}</span>."
+	},
+	"createModeDialog": {
+		"title": "Vytvořit nový režim",
+		"close": "Zavřít",
+		"name": {
+			"label": "Název",
+			"placeholder": "Zadejte název režimu"
+		},
+		"slug": {
+			"label": "Slug",
+			"description": "Slug se používá v URL a názvech souborů. Měl by být malými písmeny a obsahovat pouze písmena, čísla a pomlčky."
+		},
+		"saveLocation": {
+			"label": "Umístění uložení",
+			"description": "Vyberte, kam uložit tento režim. Projektspecifické režimy mají přednost před globálními režimy.",
+			"global": {
+				"label": "Globální",
+				"description": "Dostupné ve všech pracovních prostorech"
+			},
+			"project": {
+				"label": "Projektspecifický (.roomodes)",
+				"description": "Dostupné pouze v tomto pracovním prostoru, má přednost před globálním"
+			}
+		},
+		"roleDefinition": {
+			"label": "Definice role",
+			"description": "Definujte odbornost a osobnost Roo pro tento režim."
+		},
+		"description": {
+			"label": "Krátký popis (pro lidi)",
+			"description": "Krátký popis zobrazený v rozevíracím seznamu výběru režimu."
+		},
+		"whenToUse": {
+			"label": "Kdy použít (volitelné)",
+			"description": "Pokyny pro Roo, kdy by měl být tento režim použit. To pomáhá Orchestrátorovi vybrat správný režim pro úkol."
+		},
+		"tools": {
+			"label": "Dostupné nástroje",
+			"description": "Vyberte, které nástroje může tento režim používat."
+		},
+		"customInstructions": {
+			"label": "Vlastní pokyny (volitelné)",
+			"description": "Přidejte behaviorální pokyny specifické pro tento režim."
+		},
+		"buttons": {
+			"cancel": "Zrušit",
+			"create": "Vytvořit režim"
+		},
+		"deleteMode": "Smazat režim"
+	},
+	"allFiles": "všechny soubory",
+	"deleteMode": {
+		"title": "Smazat režim",
+		"message": "Opravdu chcete smazat režim \"{{modeName}}\"?",
+		"rulesFolder": "Tento režim má složku pravidel na {{folderPath}}, která bude také smazána.",
+		"descriptionNoRules": "Opravdu chcete smazat tento vlastní režim?",
+		"confirm": "Smazat",
+		"cancel": "Zrušit"
+	}
+}

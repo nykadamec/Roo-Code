@@ -1,0 +1,14 @@
+{
+	"title": "Účet",
+	"profilePicture": "Profilový obrázek",
+	"logOut": "Odhlásit se",
+	"testApiAuthentication": "Testovat ověření API",
+	"signIn": "Připojit k Roo Code Cloud",
+	"connect": "Připojit",
+	"cloudBenefitsTitle": "Připojte se k Roo Code Cloud",
+	"cloudBenefitsSubtitle": "Synchronizujte své příkazy a telemetrii pro povolení:",
+	"cloudBenefitHistory": "Online historie úkolů",
+	"cloudBenefitSharing": "Funkce sdílení a spolupráce",
+	"cloudBenefitMetrics": "Metriky využití založené na úkolech, tokenech a nákladech",
+	"visitCloudWebsite": "Navštívit Roo Code Cloud"
+}

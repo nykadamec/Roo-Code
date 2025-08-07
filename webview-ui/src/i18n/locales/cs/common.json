@@ -1,0 +1,87 @@
+{
+	"errorBoundary": {
+		"title": "Něco se pokazilo",
+		"reportText": "Pomozte nám zlepšit se nahlášením této chyby na",
+		"githubText": "naší stránce GitHub Issues",
+		"copyInstructions": "Zkopírujte a vložte následující chybovou zprávu pro její zahrnutí jako součást vašeho podání:",
+		"errorStack": "Zásobník chyb:",
+		"componentStack": "Zásobník komponent:"
+	},
+	"answers": {
+		"yes": "Ano",
+		"no": "Ne",
+		"cancel": "Zrušit",
+		"remove": "Odstranit",
+		"keep": "Ponechat"
+	},
+	"number_format": {
+		"thousand_suffix": "k",
+		"million_suffix": "m",
+		"billion_suffix": "mld"
+	},
+	"ui": {
+		"search_placeholder": "Hledat...",
+		"no_results": "Nebyly nalezeny žádné výsledky"
+	},
+	"mermaid": {
+		"loading": "Generuji mermaid diagram...",
+		"render_error": "Nelze vykreslit diagram",
+		"buttons": {
+			"zoom": "Přiblížení",
+			"zoomIn": "Přiblížit",
+			"zoomOut": "Oddálit",
+			"copy": "Kopírovat",
+			"save": "Uložit obrázek",
+			"viewCode": "Zobrazit kód",
+			"viewDiagram": "Zobrazit diagram",
+			"close": "Zavřít"
+		},
+		"modal": {
+			"codeTitle": "Mermaid kód"
+		},
+		"tabs": {
+			"diagram": "Diagram",
+			"code": "Kód"
+		},
+		"feedback": {
+			"imageCopied": "Obrázek zkopírován do schránky",
+			"copyError": "Chyba při kopírování obrázku"
+		}
+	},
+	"file": {
+		"errors": {
+			"invalidDataUri": "Neplatný formát datového URI",
+			"copyingImage": "Chyba při kopírování obrázku: {{error}}",
+			"openingImage": "Chyba při otevírání obrázku: {{error}}",
+			"pathNotExists": "Cesta neexistuje: {{path}}",
+			"couldNotOpen": "Nelze otevřít soubor: {{error}}",
+			"couldNotOpenGeneric": "Nelze otevřít soubor!"
+		},
+		"success": {
+			"imageDataUriCopied": "Datový URI obrázku zkopírován do schránky"
+		}
+	},
+	"confirmation": {
+		"deleteMessage": "Smazat zprávu",
+		"deleteWarning": "Smazání této zprávy smaže všechny následující zprávy v konverzaci. Chcete pokračovat?",
+		"editMessage": "Upravit zprávu",
+		"editWarning": "Úprava této zprávy smaže všechny následující zprávy v konverzaci. Chcete pokračovat?",
+		"proceed": "Pokračovat"
+	},
+	"time_ago": {
+		"just_now": "právě teď",
+		"seconds_ago": "před {{count}} sekundami",
+		"minute_ago": "před minutou",
+		"minutes_ago": "před {{count}} minutami",
+		"hour_ago": "před hodinou",
+		"hours_ago": "před {{count}} hodinami",
+		"day_ago": "před dnem",
+		"days_ago": "před {{count}} dny",
+		"week_ago": "před týdnem",
+		"weeks_ago": "před {{count}} týdny",
+		"month_ago": "před měsícem",
+		"months_ago": "před {{count}} měsíci",
+		"year_ago": "před rokem",
+		"years_ago": "před {{count}} lety"
+	}
+}

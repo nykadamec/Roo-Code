@@ -1,0 +1,13 @@
+{
+	"dialogTitle": "Human Relay - Pomozte prosím s kopírováním/vkládáním informací",
+	"dialogDescription": "Zkopírujte prosím následující příkaz do webové AI a poté vložte odpověď AI do vstupního pole níže.",
+	"copiedToClipboard": "Zkopírováno do schránky",
+	"aiResponse": {
+		"label": "Zadejte prosím odpověď AI:",
+		"placeholder": "Vložte odpověď AI sem..."
+	},
+	"actions": {
+		"cancel": "Zrušit",
+		"submit": "Odeslat"
+	}
+}

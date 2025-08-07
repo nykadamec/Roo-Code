@@ -1,0 +1,382 @@
+{
+	"greeting": "Vítejte v Roo Code!",
+	"task": {
+		"title": "Úkol",
+		"seeMore": "Zobrazit více",
+		"seeLess": "Zobrazit méně",
+		"tokens": "Tokeny",
+		"cache": "Cache",
+		"apiCost": "Náklady API",
+		"size": "Velikost",
+		"condenseContext": "Inteligentně zmenšit kontext",
+		"contextWindow": "Délka kontextu",
+		"closeAndStart": "Zavřít úkol a začít nový",
+		"export": "Exportovat historii úkolu",
+		"share": "Sdílet úkol",
+		"delete": "Smazat úkol (Shift + Klik pro přeskočení potvrzení)",
+		"shareWithOrganization": "Sdílet s organizací",
+		"shareWithOrganizationDescription": "Pouze členové vaší organizace mají přístup",
+		"sharePublicly": "Sdílet veřejně",
+		"sharePubliclyDescription": "Kdokoli s odkazem má přístup",
+		"connectToCloud": "Připojit k cloudu",
+		"connectToCloudDescription": "Přihlaste se k Roo Code Cloud pro sdílení úkolů",
+		"sharingDisabledByOrganization": "Sdílení zakázáno organizací",
+		"shareSuccessOrganization": "Odkaz organizace zkopírován do schránky",
+		"shareSuccessPublic": "Veřejný odkaz zkopírován do schránky"
+	},
+	"unpin": "Odepnout",
+	"pin": "Připnout",
+	"retry": {
+		"title": "Zkusit znovu",
+		"tooltip": "Zkusit operaci znovu"
+	},
+	"startNewTask": {
+		"title": "Začít nový úkol",
+		"tooltip": "Začít nový úkol"
+	},
+	"proceedAnyways": {
+		"title": "Pokračovat i přesto",
+		"tooltip": "Pokračovat během provádění příkazu"
+	},
+	"save": {
+		"title": "Uložit",
+		"tooltip": "Uložit změny zprávy"
+	},
+	"tokenProgress": {
+		"availableSpace": "Dostupné místo: {{amount}} tokenů",
+		"tokensUsed": "Použité tokeny: {{used}} z {{total}}",
+		"reservedForResponse": "Vyhrazeno pro odpověď modelu: {{amount}} tokenů"
+	},
+	"reject": {
+		"title": "Odmítnout",
+		"tooltip": "Odmítnout tuto akci"
+	},
+	"completeSubtaskAndReturn": "Dokončit podúkol a vrátit se",
+	"approve": {
+		"title": "Schválit",
+		"tooltip": "Schválit tuto akci"
+	},
+	"read-batch": {
+		"approve": {
+			"title": "Schválit vše"
+		},
+		"deny": {
+			"title": "Odmítnout vše"
+		}
+	},
+	"runCommand": {
+		"title": "Spustit příkaz",
+		"tooltip": "Spustit tento příkaz"
+	},
+	"proceedWhileRunning": {
+		"title": "Pokračovat během běhu",
+		"tooltip": "Pokračovat přes varování"
+	},
+	"killCommand": {
+		"title": "Ukončit příkaz",
+		"tooltip": "Ukončit aktuální příkaz"
+	},
+	"resumeTask": {
+		"title": "Obnovit úkol",
+		"tooltip": "Pokračovat v aktuálním úkolu"
+	},
+	"terminate": {
+		"title": "Ukončit",
+		"tooltip": "Ukončit aktuální úkol"
+	},
+	"cancel": {
+		"title": "Zrušit",
+		"tooltip": "Zrušit aktuální operaci"
+	},
+	"editMessage": {
+		"placeholder": "Upravit vaši zprávu..."
+	},
+	"scrollToBottom": "Posunout se na konec chatu",
+	"about": "Generujte, refaktorujte a ladte kód s pomocí AI. Podívejte se na naši <DocsLink>dokumentaci</DocsLink> pro více informací.",
+	"onboarding": "Váš seznam úkolů v tomto pracovním prostoru je prázdný.",
+	"rooTips": {
+		"boomerangTasks": {
+			"title": "Orchestrace úkolů",
+			"description": "Rozdělte úkoly na menší, zvládnutelné části"
+		},
+		"stickyModels": {
+			"title": "Přilnavé modely",
+			"description": "Každý režim si pamatuje váš naposledy použitý model"
+		},
+		"tools": {
+			"title": "Nástroje",
+			"description": "Povolte AI řešit problémy procházením webu, spouštěním příkazů a dalšími funkcemi"
+		},
+		"customizableModes": {
+			"title": "Upravitelné režimy",
+			"description": "Specializované persony s vlastním chováním a přiřazenými modely"
+		}
+	},
+	"selectMode": "Vyberte režim pro interakci",
+	"selectApiConfig": "Vyberte konfiguraci API",
+	"enhancePrompt": "Vylepšit příkaz s dalším kontextem",
+	"modeSelector": {
+		"title": "Režimy",
+		"marketplace": "Marketplace režimů",
+		"settings": "Nastavení režimů",
+		"description": "Specializované persony, které přizpůsobují chování Roo.",
+		"searchPlaceholder": "Hledat režimy...",
+		"noResults": "Nebyly nalezeny žádné výsledky"
+	},
+	"enhancePromptDescription": "Tlačítko 'Vylepšit příkaz' pomáhá zlepšit váš příkaz poskytnutím dalšího kontextu, objasnění nebo převyprávěním. Zkuste sem napsat příkaz a znovu kliknout na tlačítko, abyste viděli, jak funguje.",
+	"addImages": "Přidat obrázky ke zprávě",
+	"sendMessage": "Odeslat zprávu",
+	"stopTts": "Zastavit text na řeč",
+	"typeMessage": "Napište zprávu...",
+	"typeTask": "Zadejte zde svůj úkol...",
+	"addContext": "@ pro přidání kontextu, / pro příkazy",
+	"dragFiles": "podržte shift pro přetažení souborů",
+	"dragFilesImages": "podržte shift pro přetažení souborů/obrázků",
+	"errorReadingFile": "Chyba při čtení souboru:",
+	"noValidImages": "Nebyly zpracovány žádné platné obrázky",
+	"separator": "Oddělovač",
+	"edit": "Upravit...",
+	"forNextMode": "pro další režim",
+	"forPreviousMode": "pro předchozí režim",
+	"apiRequest": {
+		"title": "Požadavek API",
+		"failed": "Požadavek API selhal",
+		"streaming": "Požadavek API...",
+		"cancelled": "Požadavek API zrušen",
+		"streamingFailed": "Streamování API selhalo"
+	},
+	"checkpoint": {
+		"regular": "Kontrolní bod",
+		"initializingWarning": "Stále inicializuji kontrolní bod... Pokud to trvá příliš dlouho, můžete zakázat kontrolní body v <settingsLink>nastavení</settingsLink> a restartovat svůj úkol.",
+		"menu": {
+			"viewDiff": "Zobrazit diff",
+			"restore": "Obnovit kontrolní bod",
+			"restoreFiles": "Obnovit soubory",
+			"restoreFilesDescription": "Obnoví soubory vašeho projektu zpět na snímek pořízený v tomto bodě.",
+			"restoreFilesAndTask": "Obnovit soubory a úkol",
+			"confirm": "Potvrdit",
+			"cancel": "Zrušit",
+			"cannotUndo": "Tuto akci nelze vrátit zpět.",
+			"restoreFilesAndTaskDescription": "Obnoví soubory vašeho projektu zpět na snímek pořízený v tomto bodě a smaže všechny zprávy po tomto bodě."
+		},
+		"current": "Aktuální"
+	},
+	"contextCondense": {
+		"title": "Kontext zmenšen",
+		"condensing": "Zmenšuji kontext...",
+		"errorHeader": "Nepodařilo se zmenšit kontext",
+		"tokens": "tokenů"
+	},
+	"instructions": {
+		"wantsToFetch": "Roo chce načíst podrobné pokyny pro pomoc s aktuálním úkolem"
+	},
+	"fileOperations": {
+		"wantsToRead": "Roo chce přečíst tento soubor:",
+		"wantsToReadMultiple": "Roo chce přečíst více souborů:",
+		"wantsToReadAndXMore": "Roo chce přečíst tento soubor a {{count}} dalších:",
+		"wantsToReadOutsideWorkspace": "Roo chce přečíst tento soubor mimo pracovní prostor:",
+		"didRead": "Roo přečetl tento soubor:",
+		"wantsToEdit": "Roo chce upravit tento soubor:",
+		"wantsToEditOutsideWorkspace": "Roo chce upravit tento soubor mimo pracovní prostor:",
+		"wantsToEditProtected": "Roo chce upravit chráněný konfigurační soubor:",
+		"wantsToApplyBatchChanges": "Roo chce použít změny na více souborů:",
+		"wantsToCreate": "Roo chce vytvořit nový soubor:",
+		"wantsToSearchReplace": "Roo chce hledat a nahradit v tomto souboru:",
+		"didSearchReplace": "Roo provedl hledání a nahrazení v tomto souboru:",
+		"wantsToInsert": "Roo chce vložit obsah do tohoto souboru:",
+		"wantsToInsertWithLineNumber": "Roo chce vložit obsah do tohoto souboru na řádek {{lineNumber}}:",
+		"wantsToInsertAtEnd": "Roo chce přidat obsah na konec tohoto souboru:"
+	},
+	"directoryOperations": {
+		"wantsToViewTopLevel": "Roo chce zobrazit soubory nejvyšší úrovně v tomto adresáři:",
+		"didViewTopLevel": "Roo zobrazil soubory nejvyšší úrovně v tomto adresáři:",
+		"wantsToViewTopLevelOutsideWorkspace": "Roo chce zobrazit soubory nejvyšší úrovně v tomto adresáři (mimo pracovní prostor):",
+		"didViewTopLevelOutsideWorkspace": "Roo zobrazil soubory nejvyšší úrovně v tomto adresáři (mimo pracovní prostor):",
+		"wantsToViewRecursive": "Roo chce rekurzivně zobrazit všechny soubory v tomto adresáři:",
+		"didViewRecursive": "Roo rekurzivně zobrazil všechny soubory v tomto adresáři:",
+		"wantsToViewRecursiveOutsideWorkspace": "Roo chce rekurzivně zobrazit všechny soubory v tomto adresáři (mimo pracovní prostor):",
+		"didViewRecursiveOutsideWorkspace": "Roo rekurzivně zobrazil všechny soubory v tomto adresáři (mimo pracovní prostor):",
+		"wantsToViewDefinitions": "Roo chce zobrazit názvy definic zdrojového kódu používané v tomto adresáři:",
+		"didViewDefinitions": "Roo zobrazil názvy definic zdrojového kódu používané v tomto adresáři:",
+		"wantsToViewDefinitionsOutsideWorkspace": "Roo chce zobrazit názvy definic zdrojového kódu používané v tomto adresáři (mimo pracovní prostor):",
+		"didViewDefinitionsOutsideWorkspace": "Roo zobrazil názvy definic zdrojového kódu používané v tomto adresáři (mimo pracovní prostor):",
+		"wantsToSearch": "Roo chce hledat v tomto adresáři <code>{{regex}}</code>:",
+		"didSearch": "Roo hledal v tomto adresáři <code>{{regex}}</code>:",
+		"wantsToSearchOutsideWorkspace": "Roo chce hledat v tomto adresáři (mimo pracovní prostor) <code>{{regex}}</code>:",
+		"didSearchOutsideWorkspace": "Roo hledal v tomto adresáři (mimo pracovní prostor) <code>{{regex}}</code>:"
+	},
+	"codebaseSearch": {
+		"wantsToSearch": "Roo chce hledat v kódové bázi <code>{{query}}</code>:",
+		"wantsToSearchWithPath": "Roo chce hledat v kódové bázi <code>{{query}}</code> v <code>{{path}}</code>:",
+		"didSearch_one": "Nalezen 1 výsledek",
+		"didSearch_other": "Nalezeno {{count}} výsledků",
+		"resultTooltip": "Skóre podobnosti: {{score}} (klikněte pro otevření souboru)"
+	},
+	"commandOutput": "Výstup příkazu",
+	"commandExecution": {
+		"running": "Běží",
+		"pid": "PID: {{pid}}",
+		"exited": "Ukončen ({{exitCode}})",
+		"manageCommands": "Spravovat oprávnění příkazů",
+		"commandManagementDescription": "Správa oprávnění příkazů: Klikněte na ✓ pro povolení automatického spouštění, ✗ pro zakázání spouštění. Vzory lze přepínat nebo odstraňovat ze seznamů. <settingsLink>Zobrazit všechna nastavení</settingsLink>",
+		"addToAllowed": "Přidat na povolený seznam",
+		"removeFromAllowed": "Odebrat z povoleného seznamu",
+		"addToDenied": "Přidat na zakázaný seznam",
+		"removeFromDenied": "Odebrat ze zakázaného seznamu",
+		"abortCommand": "Přerušit spouštění příkazu",
+		"expandOutput": "Rozbalit výstup",
+		"collapseOutput": "Sbalit výstup",
+		"expandManagement": "Rozbalit sekci správy příkazů",
+		"collapseManagement": "Sbalit sekci správy příkazů"
+	},
+	"response": "Odpověď",
+	"arguments": "Argumenty",
+	"mcp": {
+		"wantsToUseTool": "Roo chce použít nástroj na serveru {{serverName}} MCP:",
+		"wantsToAccessResource": "Roo chce přistoupit k prostředku na serveru {{serverName}} MCP:"
+	},
+	"modes": {
+		"wantsToSwitch": "Roo chce přepnout na režim {{mode}}",
+		"wantsToSwitchWithReason": "Roo chce přepnout na režim {{mode}} protože: {{reason}}",
+		"didSwitch": "Roo přepnul na režim {{mode}}",
+		"didSwitchWithReason": "Roo přepnul na režim {{mode}} protože: {{reason}}"
+	},
+	"subtasks": {
+		"wantsToCreate": "Roo chce vytvořit nový podúkol v režimu {{mode}}:",
+		"wantsToFinish": "Roo chce dokončit tento podúkol",
+		"newTaskContent": "Instrukce podúkolu",
+		"completionContent": "Podúkol dokončen",
+		"resultContent": "Výsledky podúkolu",
+		"defaultResult": "Prosím pokračujte na další úkol.",
+		"completionInstructions": "Podúkol dokončen! Můžete zkontrolovat výsledky a navrhnout jakékoli opravy nebo další kroky. Pokud vše vypadá dobře, potvrďte pro vrácení výsledku do nadřazeného úkolu."
+	},
+	"questions": {
+		"hasQuestion": "Roo má otázku:"
+	},
+	"taskCompleted": "Úkol dokončen",
+	"error": "Chyba",
+	"diffError": {
+		"title": "Úprava neúspěšná"
+	},
+	"troubleMessage": "Roo má potíže...",
+	"powershell": {
+		"issues": "Zdá se, že máte problémy s Windows PowerShell, podívejte se na toto"
+	},
+	"autoApprove": {
+		"title": "Automatické schvalování:",
+		"none": "Žádné",
+		"description": "Automatické schvalování umožňuje Roo Code provádět akce bez žádostí o povolení. Povolte pouze pro akce, kterým plně důvěřujete. Podrobnější konfigurace je k dispozici v <settingsLink>Nastavení</settingsLink>.",
+		"selectOptionsFirst": "Vyberte alespoň jednu možnost níže pro povolení automatického schvalování",
+		"toggleAriaLabel": "Přepnout automatické schvalování",
+		"disabledAriaLabel": "Automatické schvalování zakázáno - nejprve vyberte možnosti"
+	},
+	"announcement": {
+		"title": "🎉 Roo Code {{version}} vydáno",
+		"description": "Roo Code {{version}} přináší výkonné nové funkce a významná vylepšení pro zlepšení vašeho vývojového workflow.",
+		"whatsNew": "Co je nového",
+		"feature1": "<bold>Fronta zpráv</bold>: Řaďte více zpráv, zatímco Roo pracuje, což vám umožní pokračovat v plánování vašeho workflow bez přerušení.",
+		"feature2": "<bold>Vlastní příkazy s lomítkem</bold>: Vytvořte personalizované příkazy s lomítkem pro rychlý přístup k často používaným příkazům a workflow s plným UI managementem.",
+		"feature3": "<bold>Vylepšené nástroje Gemini</bold>: Nové schopnosti kontextu URL a zakotvení Google Search poskytují modelům Gemini informace z webu v reálném čase a vylepšené výzkumné schopnosti.",
+		"hideButton": "Skrýt oznámení",
+		"detailsDiscussLinks": "Získejte více podrobností a diskutujte na <discordLink>Discordu</discordLink> a <redditLink>Redditu</redditLink> 🚀"
+	},
+	"reasoning": {
+		"thinking": "Přemýšlím",
+		"seconds": "{{count}}s"
+	},
+	"followUpSuggest": {
+		"copyToInput": "Kopírovat do vstupu (stejné jako shift + klik)",
+		"autoSelectCountdown": "Automatický výběr za {{count}}s",
+		"countdownDisplay": "{{count}}s"
+	},
+	"browser": {
+		"rooWantsToUse": "Roo chce použít prohlížeč:",
+		"consoleLogs": "Záznamy konzole",
+		"noNewLogs": "(Žádné nové záznamy)",
+		"screenshot": "Snímek obrazovky prohlížeče",
+		"cursor": "kurzor",
+		"navigation": {
+			"step": "Krok {{current}} z {{total}}",
+			"previous": "Předchozí",
+			"next": "Další"
+		},
+		"sessionStarted": "Relace prohlížeče spuštěna",
+		"actions": {
+			"title": "Akce procházení: ",
+			"launch": "Spustit prohlížeč na {{url}}",
+			"click": "Kliknout ({{coordinate}})",
+			"type": "Napsat \"{{text}}\"",
+			"scrollDown": "Posunout dolů",
+			"scrollUp": "Posunout nahoru",
+			"close": "Zavřít prohlížeč"
+		}
+	},
+	"codeblock": {
+		"tooltips": {
+			"expand": "Rozbalit blok kódu",
+			"collapse": "Sbalit blok kódu",
+			"enable_wrap": "Povolit zalamování slov",
+			"disable_wrap": "Zakázat zalamování slov",
+			"copy_code": "Kopírovat kód"
+		}
+	},
+	"systemPromptWarning": "VAROVÁNÍ: Aktivní přepsání vlastního systémového příkazu. Toto může vážně narušit funkčnost a způsobit nepředvídatelné chování.",
+	"profileViolationWarning": "Aktuální profil není kompatibilní s nastavením vaší organizace",
+	"shellIntegration": {
+		"title": "Varování spouštění příkazu",
+		"description": "Váš příkaz je spouštěn bez integrace shell terminálu VSCode. Pro potlačení tohoto varování můžete zakázat integraci shell v části <strong>Terminál</strong> <settingsLink>nastavení Roo Code</settingsLink> nebo vyřešit problémy s integrací terminálu VSCode pomocí odkazu níže.",
+		"troubleshooting": "Klikněte sem pro dokumentaci integrace shell."
+	},
+	"ask": {
+		"autoApprovedRequestLimitReached": {
+			"title": "Dosažen limit automaticky schválených požadavků",
+			"description": "Roo dosáhl limitu {{count}} automaticky schválených požadavků API. Chcete resetovat počet a pokračovat v úkolu?",
+			"button": "Resetovat a pokračovat"
+		},
+		"autoApprovedCostLimitReached": {
+			"title": "Dosažen limit automaticky schválených nákladů",
+			"description": "Roo dosáhl limitu ${{count}} automaticky schválených nákladů. Chcete resetovat náklady a pokračovat v úkolu?",
+			"button": "Resetovat a pokračovat"
+		}
+	},
+	"indexingStatus": {
+		"ready": "Index připraven",
+		"indexing": "Indexuji {{percentage}}%",
+		"indexed": "Indexováno",
+		"error": "Chyba indexu",
+		"status": "Stav indexu"
+	},
+	"versionIndicator": {
+		"ariaLabel": "Verze {{version}} - Klikněte pro zobrazení poznámek k vydání"
+	},
+	"rooCloudCTA": {
+		"title": "Roo Code Cloud brzy přijde!",
+		"description": "Spouštějte Roomote agenty v cloudu, přistupujte ke svým úkolům odkudkoli, spolupracujte s ostatními a více.",
+		"joinWaitlist": "Přidejte se na čekací seznam pro včasný přístup."
+	},
+	"command": {
+		"triggerDescription": "Spustit příkaz {{name}}"
+	},
+	"slashCommands": {
+		"tooltip": "Spravovat příkazy s lomítkem",
+		"title": "Příkazy s lomítkem",
+		"description": "Vytvořte vlastní příkazy s lomítkem pro rychlý přístup k často používaným příkazům a workflow. <DocsLink>Dokumentace</DocsLink>",
+		"globalCommands": "Globální příkazy",
+		"workspaceCommands": "Příkazy pracovního prostoru",
+		"globalCommand": "Globální příkaz",
+		"editCommand": "Upravit příkaz",
+		"deleteCommand": "Smazat příkaz",
+		"newGlobalCommandPlaceholder": "Nový globální příkaz...",
+		"newWorkspaceCommandPlaceholder": "Nový příkaz pracovního prostoru...",
+		"deleteDialog": {
+			"title": "Smazat příkaz",
+			"description": "Opravdu chcete smazat příkaz \"{{name}}\"? Tuto akci nelze vrátit zpět.",
+			"cancel": "Zrušit",
+			"confirm": "Smazat"
+		}
+	},
+	"queuedMessages": {
+		"title": "Řazené zprávy:",
+		"clickToEdit": "Klikněte pro úpravu zprávy"
+	}
+}
